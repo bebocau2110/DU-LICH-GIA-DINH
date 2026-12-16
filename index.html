@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Du lịch gia đình Đà Nẵng Hội An</title>
+<meta name="claude:search" content="Trang lịch trình du lịch gia đình 5 ngày 4 đêm Đà Nẵng và Hội An, có nút chuyển tiếng Việt và tiếng Anh. Xem lịch từng ngày theo giờ, hình minh họa các điểm đến, thực đơn ăn uống, thời gian di chuyển, thời tiết và đồ cần mang. Giống một cuốn cẩm nang chuyến đi cho đoàn đông người.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffaf3;--ink:#3b3a46;--mute:#7a7684;--ochre:#fbe9b0;--ochreInk:#3b3a46;--sea:#bfe3e0;--seaDeep:#3f7f80;--seaSoft:#e9f5f3;--red:#f2a1a1;--card:#ffffff;--line:#efe4d6}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5.4vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:18px}
+h3{font-size:18px;font-weight:700}
+p{margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--seaDeep);outline-offset:2px}
+nav.top{position:sticky;top:0;z-index:5;background:var(--ochre);color:var(--ochreInk);display:flex;gap:8px;align-items:center;padding:8px max(5vw,16px);border-bottom:1px solid rgba(0,0,0,.08)}
+nav.top .scroll{display:flex;gap:2px;flex:1;white-space:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 85%,transparent)}nav.top .scroll::-webkit-scrollbar{display:none}nav.top .scroll a{flex:none}
+nav.top a{color:inherit;text-decoration:none;font-weight:600;padding:10px 10px;border-radius:8px;font-size:15px}
+nav.top a:hover{background:rgba(0,0,0,.08)}
+.lang{display:flex;border:2px solid currentColor;border-radius:999px;overflow:hidden;flex:none}
+.lang button{border:0;background:transparent;color:inherit;padding:8px 14px;min-height:40px;font-weight:700}
+.lang button[aria-pressed=true]{background:var(--ochreInk);color:var(--ochre)}
+.hero{background:var(--ochre);color:var(--ochreInk);padding-top:20px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero .sub{font-size:18px;margin-top:12px;max-width:34em}
+.count{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.count div{background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;text-align:center;min-width:76px}
+.count b{display:block;font-size:30px;line-height:1}
+.count span{font-size:13px}
+.route{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:22px;font-weight:600;font-size:15px}
+.route i{font-style:normal;background:rgba(255,255,255,.55);padding:5px 10px;border-radius:999px}
+.hp{margin:0}.hp img{width:100%;height:auto;display:block;border-radius:18px;aspect-ratio:3/2;object-fit:cover}.hp figcaption{font-size:13px;margin-top:6px;opacity:.8}.hp a,.gal a{color:inherit}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.hero .note{color:inherit;opacity:.8}
+/* days */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.tabs button{flex:none;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 16px;text-align:left;min-height:56px}
+.tabs button b{display:block;font-size:16px}
+.tabs button span{font-size:13px;color:var(--mute)}
+.tabs button[aria-selected=true]{background:var(--sea);border-color:#9fd0cc;color:var(--ink)}
+.tabs button[aria-selected=true] span{color:var(--ink)}
+.dayhead{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin:20px 0 6px}
+.dayhead h3{font-size:24px}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--sea);color:var(--seaDeep)}
+.pill.ha{background:#fde2e2;color:#a5545a}
+.tl{list-style:none;margin:10px 0 0;padding:0}
+.tl li{display:grid;grid-template-columns:64px 18px minmax(0,1fr);gap:0 12px;padding-bottom:18px;position:relative}
+.tl li::before{content:"";position:absolute;left:84px;top:22px;bottom:-2px;width:2px;background:var(--line)}
+.tl li:last-child::before{display:none}
+.tl time{font-weight:800;font-size:17px;padding-top:1px}
+.dot{width:18px;height:18px;border-radius:50%;margin-top:4px;background:var(--sea);border:3px solid var(--bg);box-shadow:0 0 0 2px #8cc6c1;position:relative;z-index:1}
+.dot.food{background:var(--red);box-shadow:0 0 0 2px #e48888}
+.dot.fly{background:#fbe9b0;box-shadow:0 0 0 2px #e0c46c}
+.dot.rest{background:var(--bg)}
+.tl .what{font-weight:700;font-size:17px}
+.tl .det{color:var(--mute);font-size:15px}
+.tl .mv{display:inline-block;margin-top:4px;font-size:13px;font-weight:600;color:var(--seaDeep);border:1px dashed var(--seaDeep);border-radius:8px;padding:2px 8px}
+.daygrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.tip{background:var(--seaSoft);border-radius:16px;padding:18px;align-self:start}
+.tip h3{margin-bottom:8px}
+.tip ul{margin:0;padding-left:20px}
+/* places */
+.places{background:var(--sea);color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.gal figure{margin:0;background:rgba(255,255,255,.6);border-radius:16px;overflow:hidden}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.gal .cr{display:block;font-size:13px;margin-top:6px;opacity:.75}
+.gal figcaption{padding:12px 16px 16px}
+.ph{display:block;position:relative;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
+.cnt{position:absolute;right:10px;bottom:10px;background:rgba(255,255,255,.9);color:var(--ink);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(30,28,36,.94);color:#fff;display:flex;flex-direction:column}
+.lb[hidden]{display:none}
+.lbh{display:flex;align-items:center;gap:14px;padding:10px max(4vw,12px)}
+.lbh b{font-size:18px;flex:1}
+.lbs{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;min-height:0}
+.sl{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px max(4vw,12px) 16px}
+.sl img{max-width:100%;max-height:calc(100% - 30px);object-fit:contain;border-radius:10px}
+.sl figcaption{font-size:13px;margin-top:8px;opacity:.75}.sl a{color:#fff}
+.lbb{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:999px;min-width:44px;min-height:44px;font-size:22px}
+.lbb:hover{background:rgba(255,255,255,.28)}
+.nav{position:absolute;top:50%;transform:translateY(-50%);font-size:34px;width:52px;height:52px}
+.prev{left:10px}.next{right:10px}
+.gal figcaption b{display:block;font-size:17px}
+.gal figcaption span{font-size:14px;opacity:.85}
+.places .note{color:var(--mute)}
+@media(max-width:600px){nav.top{padding:6px 12px;gap:6px}nav.top a{padding:10px 8px;font-size:14px}.lang button{padding:6px 10px;min-height:36px}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gal figcaption{padding:8px 10px 10px}.gal figcaption b{font-size:15px}.gal figcaption span{font-size:13px}.cnt{font-size:12px;padding:2px 8px;right:6px;bottom:6px}
+.hc dl{grid-template-columns:1fr}.hc dd{margin-bottom:6px}
+.fmeals{grid-template-columns:1fr}.meal{flex-direction:row;flex-wrap:wrap;padding:0;gap:0}.meal img,.meal .noimg{width:96px;aspect-ratio:1;margin:0;font-size:14px}.meal>span.k,.meal>b,.meal>span.d{width:calc(100% - 96px);padding:2px 12px}.meal>span.k{padding-top:10px}
+.meal{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-rows:auto auto 1fr}.meal img,.meal .noimg{grid-row:1/4;height:100%}.meal>span.k,.meal>b,.meal>span.d{width:auto}
+.tl li{grid-template-columns:52px 18px minmax(0,1fr);gap:0 8px}.tl li::before{left:68px}.tl time{font-size:15px}
+.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* print view */
+.pr nav.top,.pr .tabs,.pr .count,.pr .lb,.pr #msvg,.pr .legd,.pr .hp figcaption,.pr .addin{display:none!important}
+.pr .mapwrap{grid-template-columns:1fr}.pr .legs{max-height:none;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pr .pday{break-inside:auto;margin-bottom:28px}.pr .tl li,.pr .meal,.pr .gal figure,.pr .hc,.pr .rc{break-inside:avoid}
+.pr .meal .dl{grid-column:1/-1;padding:4px 14px 0;font-size:14px;color:var(--ink)}
+.pr .band{padding-block:24px}.pr h2{break-after:avoid}
+@media print{@page{size:A4;margin:12mm}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+/* hotels */
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.hc{background:var(--card);border-radius:16px;padding:18px;display:grid;gap:8px;border:1px solid var(--line)}
+.hc h3{font-size:20px}.hc dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px}.hc dt{color:var(--mute)}.hc dd{margin:0;font-weight:600}
+.hc a.map{justify-self:start;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--sea);color:var(--ink);font-weight:700;text-decoration:none}
+.hr ul{list-style:none;margin:6px 0;padding:0;display:grid;gap:6px}.hr li{display:grid;font-size:15px;border-bottom:1px solid var(--line);padding-bottom:6px}.hr small{color:var(--mute);font-size:13px}.hr a{font-size:14px;color:var(--seaDeep)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.rc{background:var(--card);border-radius:14px;padding:12px;border:1px solid var(--line)}
+.rc svg{width:100%;height:auto;display:block;border-radius:10px;background:#f6efe3}
+.rc b{display:block;margin-top:8px}.rc span{font-size:14px;color:var(--mute)}
+/* food */
+.menu{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.fday{margin-bottom:22px}.fday h3{margin-bottom:10px}
+.fmeals{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.meal{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 0 14px;text-align:left;color:var(--ink);overflow:hidden;display:flex;flex-direction:column;gap:2px;cursor:pointer}
+.meal img,.meal .noimg{width:100%;aspect-ratio:16/10;object-fit:cover;display:flex;align-items:center;justify-content:center;background:var(--ochre);font-weight:800;font-size:20px;margin-bottom:8px}
+.meal .k,.meal b,.meal .d{padding:0 14px}.meal .d{font-size:14px;color:var(--mute)}
+.meal:hover{border-color:#9fd0cc}
+.md{align-items:center;justify-content:center;padding:16px}
+.mdbox{background:var(--bg);color:var(--ink);border-radius:18px;width:min(720px,100%);max-height:100%;display:flex;flex-direction:column;overflow:hidden}
+.mdbox .lbb{background:var(--seaSoft);color:var(--ink)}
+.mdb{overflow:auto;padding:0 18px 18px;display:grid;gap:12px}
+.mnu summary{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--ochre);font-weight:700;cursor:pointer;list-style:none}.mnu summary::-webkit-details-marker{display:none}.mnu[open] summary{margin-bottom:8px}.mnu ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.mtab{border-collapse:collapse;width:100%}.mtab th{text-align:left;font-size:14px;color:var(--mute);border-bottom:2px solid var(--line);padding:6px 0}.mtab td{padding:8px 0;border-bottom:1px solid var(--line)}.mtab td:last-child,.mtab th:last-child{text-align:right;white-space:nowrap}
+.mph{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}.mph figure{margin:0}.mph img{width:100%;border-radius:10px;aspect-ratio:4/3;object-fit:cover}.mph figcaption{font-size:13px;color:var(--mute)}.mph a{color:inherit}
+.mdb .map{justify-self:start;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--sea);color:var(--ink);font-weight:700;text-decoration:none}
+.meal .k{font-size:13px;font-weight:700;color:#b86a6a}
+.meal h3{margin:4px 0 4px}
+.meal p{font-size:15px;color:var(--mute)}
+/* move */
+.mvrow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:6px 16px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.bar{height:26px;border-radius:6px;background:var(--sea);color:var(--ink);font-size:13px;font-weight:700;display:flex;align-items:center;padding:0 8px;white-space:nowrap}
+.bar.fly{background:#f6dc8e}
+@media(max-width:600px){.mvrow{grid-template-columns:1fr}.daygrid,.hero .wrap{grid-template-columns:1fr}}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start}
+#msvg{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.legs{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:520px;overflow:auto}
+.legs button{width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;display:grid;gap:4px;color:var(--ink);min-height:44px}
+.legs button[aria-pressed=true]{border-color:#e48888;background:#fff4f2}
+.ld{font-size:13px;color:var(--mute)}.ln{font-weight:700}
+.legd{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.legd .map{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--sea);color:var(--ink);font-weight:700;text-decoration:none}
+@media(max-width:700px){.mapwrap{grid-template-columns:1fr}.legs{max-height:none}}
+/* prep */
+.prep{background:var(--ochre);color:var(--ochreInk)}
+.cols3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.big{font-size:44px;font-weight:800;line-height:1}
+.chk{list-style:none;padding:0;margin:0}
+.chk li{margin:0}
+.chk label{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--seaDeep);flex:none}
+.prep table{border-collapse:collapse;width:100%}
+.prep td{padding:8px 0;border-bottom:1px solid rgba(0,0,0,.1)}
+.prep td:last-child{text-align:right;font-weight:800;font-size:20px}
+footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute)}
+details{margin-top:8px}
+@media(prefers-reduced-motion:no-preference){.tabs button{transition:background .15s}}
+@media(max-width:600px){.hc dl{grid-template-columns:1fr;gap:0}.hc dd{margin-bottom:8px}.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fmeals{grid-template-columns:1fr}}
+.hc .pill{justify-self:start;align-self:start}
+.pr .fmeals{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pr .meal{display:grid;grid-template-columns:84px minmax(0,1fr);align-content:start;padding:0;gap:2px 0}
+.pr .meal img{grid-column:1;grid-row:1/span 4;width:84px;height:100%;min-height:84px;aspect-ratio:auto;margin:0}
+.pr .meal .noimg{display:none}.pr .meal:not(:has(img)){grid-template-columns:1fr}
+.pr .meal .k,.pr .meal b,.pr .meal .d,.pr .meal .dl{grid-column:-2;padding:0 12px}.pr .meal .k{padding-top:8px}.pr .meal .dl{padding-bottom:8px}
+.pr .gal{grid-template-columns:repeat(3,minmax(0,1fr))}.pr .cnt,.pr .hc a.map,.pr .hr a{display:none}
+.pr .legs{grid-template-columns:repeat(3,minmax(0,1fr))}.pr .legs button{padding:4px 8px;min-height:0}
+.pr .tl li{padding-bottom:10px}.pr .legs{max-height:none!important;overflow:visible}.pr [data-t=drawNote],.pr [data-t=moveNote],.pr #an .note{display:none}
+@media(max-width:600px){.meal{display:grid;grid-template-columns:96px minmax(0,1fr);grid-auto-rows:auto;align-content:start;padding:0;gap:2px 0}
+.meal img,.meal .noimg{grid-column:1;grid-row:1/span 4;width:96px;height:100%;min-height:96px;aspect-ratio:auto;margin:0;font-size:14px}
+.meal .k,.meal b,.meal .d{grid-column:2;padding:0 12px}.meal .k{padding-top:10px}.meal .d{padding-bottom:10px}.pr .meal .dl{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<nav class="top">
+  <div class="scroll">
+    <a href="#lich" data-t="navPlan">Lịch trình</a><a href="#diem" data-t="navPlaces">Điểm đến</a><a href="#ks" data-t="navHotel">Khách sạn</a><a href="#an" data-t="navFood">Ăn uống</a><a href="#dichuyen" data-t="navMove">Di chuyển</a><a href="#chuanbi" data-t="navPrep">Chuẩn bị</a>
+  </div>
+  <div class="lang" role="group" aria-label="Ngôn ngữ / Language"><button id="lvi" aria-pressed="true">VI</button><button id="len" aria-pressed="false">EN</button></div>
+</nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <h1 data-t="title">Du lịch gia đình Đà Nẵng Hội An</h1>
+      <p class="sub" data-t="sub">5 ngày 4 đêm sau đám cưới: 2 đêm phố cổ Hội An, 2 đêm biển Đà Nẵng. Thứ Tư 7/7 đến Chủ Nhật 11/7/2027. Hội An trước để xem Ký ức Hội An, rồi ra Đà Nẵng kịp tối thứ Bảy xem Cầu Rồng phun lửa.</p>
+      <div class="count" id="count"></div>
+      <div class="route" id="route"></div>
+      <p class="note" data-t="sampleNote">Ngày, giờ bay và quán ăn đang là dự kiến, sẽ cập nhật khi chốt.</p>
+    </div>
+    <figure class="hp"><img src="img/hoian1.jpg" alt="Đèn lồng phố cổ Hội An" width="960" height="640"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Hoi_An_lantern_lights_(39513532072).jpg">Ảnh: Wikimedia Commons</a></figcaption></figure>
+  </div>
+</header>
+
+<section id="lich" class="band"><div class="wrap">
+  <h2 data-t="planH">Lịch trình từng ngày</h2>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="day"></div>
+</div></section>
+
+<section id="diem" class="band places"><div class="wrap">
+  <h2 data-t="placesH">Những nơi cả nhà sẽ ghé</h2>
+  <div class="gal" id="gal"></div>
+  <p class="note" data-t="drawNote">Bấm vào ảnh để xem phóng to, vuốt hoặc bấm mũi tên để xem các ảnh khác. Ảnh từ Wikimedia Commons.</p>
+</div></section>
+
+<section id="ks" class="band" style="background:var(--seaSoft)"><div class="wrap">
+  <h2 data-t="hotelH">Ở đâu</h2>
+  <div class="hgrid" id="hotels"></div>
+  <h3 style="margin:26px 0 12px" data-t="roomsH">Các loại phòng</h3>
+  <div class="rgrid" id="rtypes"></div>
+  <p class="note" data-t="hotelNote">Hội An dự kiến ở Legacy Hội An Resort, Đà Nẵng chưa chốt. Hình loại phòng là sơ đồ giường.</p>
+</div></section>
+
+<section id="an" class="band"><div class="wrap">
+  <h2 data-t="foodH">Ăn gì, ở đâu</h2>
+  <div id="menu"></div>
+  <p class="note" data-t="foodNote">Bấm vào từng bữa để xem thực đơn và ảnh món. Quán là gợi ý, đoàn 10 đến 15 người nên đặt bàn trước 1 ngày.</p>
+</div></section>
+
+<section id="dichuyen" class="band" style="background:var(--seaSoft)"><div class="wrap">
+  <h2 data-t="moveH">Bản đồ lộ trình</h2>
+  <div id="moves"></div>
+  <p class="note" data-t="moveNote">Bấm từng chặng để xem trên sơ đồ. Vị trí theo tọa độ thật, đường nối là đường thẳng; bấm Xem đường đi để mở chỉ đường từng ngã rẽ. Thời gian ước tính bằng xe 29 chỗ.</p>
+</div></section>
+
+<section id="chuanbi" class="band prep"><div class="wrap">
+  <h2 data-t="prepH">Chuẩn bị trước khi đi</h2>
+  <div class="cols3">
+    <div>
+      <h3 data-t="wxH">Thời tiết đầu tháng 7</h3>
+      <p class="big">29–35°C</p>
+      <p data-t="wx">Mùa khô, nắng gắt, ít mưa, biển êm. Rất hợp tắm biển, nhưng nhớ kem chống nắng, nón và uống nhiều nước.</p>
+    </div>
+    <div>
+      <h3 data-t="packH">Đồ cần mang</h3>
+      <ul class="chk" id="pack"></ul>
+    </div>
+    <div>
+      <h3 data-t="sosH">Số khẩn cấp</h3>
+      <table><tbody id="sos"></tbody></table>
+      <p class="note" data-t="leadNote">Trưởng đoàn và hướng dẫn viên: sẽ bổ sung khi chốt.</p>
+    </div>
+  </div>
+</div></section>
+
+<div id="md" class="lb md" hidden role="dialog" aria-modal="true" aria-labelledby="mdT"><div class="mdbox"><div class="lbh"><b id="mdT"></b><button id="mdX" class="lbb" aria-label="Đóng / Close">✕</button></div><div id="mdB" class="mdb"></div></div></div>
+<div id="lb" class="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbT">
+  <div class="lbh"><b id="lbT"></b><span id="lbC"></span><button id="lbX" class="lbb" aria-label="Đóng / Close">✕</button></div>
+  <div class="lbs" id="lbS"></div>
+  <button id="lbP" class="lbb nav prev" aria-label="Ảnh trước / Previous">‹</button><button id="lbN" class="lbb nav next" aria-label="Ảnh sau / Next">›</button>
+</div>
+<footer><span data-t="foot">Trang này dành cho cả nhà xem. Chi phí và mã đặt chỗ nằm ở trang riêng của người tổ chức.</span><br><span data-t="src">Lịch trình tham khảo:</span> <a href="https://vinpearl.com/vi/goi-y-5-lich-trinh-da-nang-hoi-an-4-ngay-3-dem-chi-tiet-hap-dan">Vinpearl</a>, <a href="https://www.vietnamtourism.com/vi/da-nang-trong-4-ngay-lich-trinh-tung-ngay-voi-hoi-an-ba">Vietnam Tourism</a>, <a href="https://hoianmemoriesland.com/vi/kham-pha-show-dien-thuc-canh-ky-uc-hoi-an-co-gi-d92">lịch diễn Ký ức Hội An</a>, <a href="https://sunparadiseland.com/SunParadiseLandDaNang/tin-tuc/cap-nhat-lich-phun-lua-cau-rong-da-nang-moi-nhat-2026-39683">lịch phun lửa Cầu Rồng</a>.</footer>
+
+<script>
+{
+const T={
+vi:{navPlan:"Lịch trình",navPlaces:"Điểm đến",navFood:"Ăn uống",navHotel:"Khách sạn",hotelH:"Ở đâu",roomsH:"Các loại phòng",hotelNote:"Hội An dự kiến ở Legacy Hội An Resort, Đà Nẵng chưa chốt. Hình loại phòng là sơ đồ giường.",amen:"Tiện ích",hroom:"Loại phòng ở resort",guests:"khách",roomPh:"Xem ảnh phòng trên trang đặt phòng ↗",hotelTbd:"Khách sạn: đang chọn",when:"Ngày ở",area:"Khu vực",inout:"Nhận / trả phòng",inoutV:"14:00 / 12:00 (thường lệ)",map:"Mở bản đồ",navMove:"Di chuyển",navPrep:"Chuẩn bị",title:"Du lịch gia đình Đà Nẵng Hội An",sub:"5 ngày 4 đêm sau đám cưới: 2 đêm Hội An, 2 đêm biển Đà Nẵng. Thứ Tư 7/7 đến Chủ Nhật 11/7/2027, có tối thứ Bảy xem Cầu Rồng phun lửa.",sampleNote:"Ngày, giờ bay và quán ăn đang là dự kiến, sẽ cập nhật khi chốt.",planH:"Lịch trình từng ngày",placesH:"Những nơi cả nhà sẽ ghé",drawNote:"Bấm vào ảnh để xem phóng to, vuốt hoặc bấm mũi tên để xem các ảnh khác. Ảnh từ Wikimedia Commons.",cr:"Nguồn ảnh",view:"xem ảnh",photos:"ảnh",foodH:"Ăn gì, ở đâu",foodNote:"Bấm vào từng bữa để xem thực đơn và ảnh món. Quán là gợi ý, đoàn 10 đến 15 người nên đặt bàn trước 1 ngày.",dish:"Món",price:"Giá khoảng",showMenu:"Xem menu",dishes:"món",menuNote:"Menu đang cập nhật theo quán. Ảnh hiện tại là món ăn minh họa, không phải ảnh của quán.",moveH:"Bản đồ lộ trình",mapLbl:"Sơ đồ các điểm đến",route:"Xem đường đi chi tiết ↗",moveNote:"Bấm từng chặng để xem trên sơ đồ. Vị trí theo tọa độ thật, đường nối là đường thẳng; bấm Xem đường đi để mở chỉ đường từng ngã rẽ. Thời gian ước tính bằng xe 29 chỗ.",prepH:"Chuẩn bị trước khi đi",wxH:"Thời tiết đầu tháng 7",wx:"Mùa khô, nắng gắt, ít mưa, biển êm. Rất hợp tắm biển, nhưng nhớ kem chống nắng, nón và uống nhiều nước.",packH:"Đồ cần mang",sosH:"Số khẩn cấp",leadNote:"Trưởng đoàn và hướng dẫn viên: sẽ bổ sung khi chốt.",src:"Lịch trình tham khảo:",foot:"Trang này dành cho cả nhà xem. Chi phí và mã đặt chỗ nằm ở trang riêng của người tổ chức.",
+days:"ngày",hours:"giờ",mins:"phút",gone:"Chúc cả nhà đi vui!",day:"Ngày",tips:"Lưu ý trong ngày",min:"phút",police:"Công an",fire:"Cứu hỏa",amb:"Cấp cứu",dn:"Đà Nẵng",ha:"Hội An",ct:"Cần Thơ",hcm:"TP.HCM",split:"chia 2 tốp"},
+en:{navPlan:"Itinerary",navPlaces:"Places",navFood:"Food",navHotel:"Hotels",hotelH:"Where we stay",roomsH:"Room types",hotelNote:"Hoi An: Legacy Hoi An Resort (planned). Da Nang not chosen yet. Room pictures are bed layouts.",amen:"Facilities",hroom:"Resort room types",guests:"guests",roomPh:"See room photos on the booking site ↗",hotelTbd:"Hotel: being chosen",when:"Dates",area:"Area",inout:"Check-in / out",inoutV:"2 pm / 12 noon (usual)",map:"Open map",navMove:"Getting around",navPrep:"Prepare",title:"Family trip to Da Nang & Hoi An",sub:"5 days, 4 nights after the wedding: 2 nights in Hoi An, 2 nights by the beach in Da Nang. Wednesday 7 to Sunday 11 July 2027, with Saturday night at the Dragon Bridge fire show.",sampleNote:"Dates, flight times and restaurants are tentative and will be updated once booked.",planH:"Day by day",placesH:"Where we're going",drawNote:"Tap a photo to open it, then swipe or use the arrows for more. Photos from Wikimedia Commons.",cr:"Photo source",view:"view photos",photos:"photos",foodH:"What to eat, and where",foodNote:"Tap a meal to see its menu and dish photos. Restaurants are suggestions; for 10 to 15 people, book a day ahead.",dish:"Dish",price:"About",showMenu:"See menu",dishes:"dishes",menuNote:"Menus are being updated per restaurant. Current photos show the dish, not this restaurant.",moveH:"Route map",mapLbl:"Map of stops",route:"Turn-by-turn route ↗",moveNote:"Tap a leg to see it on the map. Stops are at their real positions, joined by straight lines; tap the route button for turn-by-turn directions. Times are estimates by 29-seat coach.",prepH:"Before you go",wxH:"Weather in early July",wx:"Dry season: hot, sunny, little rain and calm sea. Great for swimming, but bring sunscreen, a hat and drink plenty of water.",packH:"Packing list",sosH:"Emergency numbers",leadNote:"Group leader and tour guide: to be added once confirmed.",src:"Itinerary references:",foot:"This page is for the whole family. Costs and booking codes live on the organiser's private page.",
+days:"days",hours:"hours",mins:"min",gone:"Have a wonderful trip!",day:"Day",tips:"Notes for the day",min:"min",police:"Police",fire:"Fire",amb:"Ambulance",dn:"Da Nang",ha:"Hoi An",ct:"Can Tho",hcm:"Ho Chi Minh City",split:"2 groups"}};
+
+const D=[
+{d:"2027-07-07",c:"ha",t:{vi:"Bay ra, Ngũ Hành Sơn, tối xem Ký ức Hội An",en:"Fly in, Marble Mountains, Hội An Memories show"},
+it:[
+["06:00","fly",{vi:"Tập trung tại sân bay Cần Thơ",en:"Meet at Can Tho airport"},{vi:"Có mặt trước giờ bay 2 tiếng để làm thủ tục cho cả đoàn.",en:"Arrive 2 hours early to check in the whole group."}],
+["08:00","fly",{vi:"Bay Cần Thơ → Đà Nẵng (dự kiến Vietnam Airlines 8:00)",en:"Flight Can Tho → Da Nang (planned Vietnam Airlines 8:00)"},{vi:"Bay thẳng khoảng 1 giờ 30 phút. Giờ bay tháng 7/2027 chưa công bố.",en:"Direct, about 1 h 30 min. July 2027 times not yet published."},{vi:"Hạ cánh khoảng 9:30",en:"Land around 9:30"}],
+["09:45","move",{vi:"Xe đón ở sân bay, đi Ngũ Hành Sơn",en:"Coach from the airport to the Marble Mountains"},{vi:"Hành lý để trên xe.",en:"Luggage stays on the coach."},{vi:"Sân bay → Ngũ Hành Sơn ~20 phút",en:"Airport → Marble Mountains ~20 min"}],
+["10:15","see",{vi:"Núi Thủy Sơn, động Huyền Không",en:"Thủy Sơn peak and Huyền Không cave"},{vi:"Có thang máy cho người lớn tuổi.",en:"There is a lift for older relatives."}],
+["11:30","move",{vi:"Xe vào Hội An",en:"Coach to Hoi An"},null,{vi:"Ngũ Hành Sơn → Hội An ~25 phút",en:"Marble Mountains → Hoi An ~25 min"}],
+["12:00","food",{vi:"Ăn trưa: cơm gà Hội An",en:"Lunch: Hội An chicken rice"}],
+["13:30","rest",{vi:"Về Legacy Hội An Resort, nghỉ, tắm hồ bơi",en:"To Legacy Hoi An Resort, rest, pool time"},{vi:"Nhận phòng chính thức từ 15:00, đoàn đông nên báo trước để nhận sớm.",en:"Official check-in from 3 pm; ask ahead for early check-in."},{vi:"Phố cổ → resort ~10 phút",en:"Old town → resort ~10 min"}],
+["16:30","see",{vi:"Xe trung chuyển của resort ra phố cổ: chùa Cầu, nhà cổ Tấn Ký",en:"Old town walk: Japanese Bridge, Tấn Ký house"},{vi:"Mua vé tham quan phố cổ tại quầy.",en:"Buy the old town ticket at a booth."}],
+["18:00","food",{vi:"Ăn tối sớm: cao lầu, hoành thánh chiên",en:"Early dinner: cao lầu noodles, fried wontons"}],
+["19:15","move",{vi:"Đi bộ hoặc xe sang Công viên Ấn tượng Hội An",en:"Walk or ride to Hội An Memories Land"},null,{vi:"Phố cổ → nơi diễn ~10 phút",en:"Old town → show venue ~10 min"}],
+["20:00","see",{vi:"Xem show Ký ức Hội An",en:"Hội An Memories show"},{vi:"Diễn khoảng 60 phút ngoài trời trên sông. Show nghỉ thứ Ba, các tối khác đều diễn.",en:"About 60 minutes, outdoors on the river. Runs every night except Tuesday."}]],
+tips:{vi:["Đặt vé show trước, chọn một dãy ghế để cả đoàn ngồi gần nhau.","Ngày dài, người lớn tuổi nên nghỉ trưa kỹ."],en:["Book show tickets ahead and pick one row so the group sits together.","Long day, older relatives should rest well at midday."]}},
+{d:"2027-07-08",c:"ha",t:{vi:"Rừng dừa Bảy Mẫu, biển An Bàng, thả đèn hoa đăng",en:"Coconut forest, An Bàng beach, lantern boat"},
+it:[
+["07:00","food",{vi:"Ăn sáng: bánh mì Hội An",en:"Breakfast: Hội An bánh mì"}],
+["08:30","move",{vi:"Xe đi rừng dừa Bảy Mẫu (Cẩm Thanh)",en:"Coach to Bảy Mẫu coconut forest"},null,{vi:"Resort → rừng dừa ~5 phút",en:"Resort → coconut forest ~5 min"}],
+["09:00","see",{vi:"Đi thuyền thúng, xem múa thúng",en:"Basket-boat ride and spinning show"}],
+["11:30","food",{vi:"Ăn trưa: hải sản đồng quê, bánh xèo",en:"Lunch: countryside seafood, bánh xèo"}],
+["13:00","rest",{vi:"Về khách sạn nghỉ trưa",en:"Back to hotel to rest"}],
+["15:30","see",{vi:"Tắm biển An Bàng",en:"Swim at An Bàng beach"},null,{vi:"Resort → An Bàng ~10 phút (resort có xe ra biển)",en:"Resort → An Bàng ~10 min (resort beach shuttle)"}],
+["18:30","food",{vi:"Ăn tối cả đoàn trong phố cổ",en:"Group dinner in the old town"}],
+["19:30","see",{vi:"Đi thuyền thả đèn hoa đăng trên sông Hoài, chợ đêm Nguyễn Hoàng",en:"Lantern boat on the Hoài River, Nguyễn Hoàng night market"},{vi:"Đèn lồng lên đẹp nhất sau 18:30.",en:"Lanterns look best after 6:30 pm."}]],
+tips:{vi:["Thuyền thúng bị ướt nhẹ, mặc đồ nhanh khô.","Phố cổ cấm xe máy buổi tối, đi bộ là chính."],en:["Basket boats splash a bit, wear quick-dry clothes.","The old town is car-free in the evening, plan to walk."]}},
+{d:"2027-07-09",c:"dn",t:{vi:"Ra Đà Nẵng: Sơn Trà, biển Mỹ Khê, Cầu Rồng",en:"To Da Nang: Sơn Trà, Mỹ Khê beach, Dragon Bridge"},
+it:[
+["07:00","food",{vi:"Ăn sáng, trả phòng",en:"Breakfast, check out"}],
+["08:30","move",{vi:"Xe ra Đà Nẵng, lên bán đảo Sơn Trà",en:"Coach to Da Nang, up Sơn Trà peninsula"},null,{vi:"Resort → Sơn Trà ~55 phút",en:"Resort → Sơn Trà ~55 min"}],
+["09:30","see",{vi:"Chùa Linh Ứng, tượng Phật Quan Âm",en:"Linh Ứng pagoda, Lady Buddha statue"},{vi:"Nhìn ra cả vịnh Đà Nẵng. Mặc đồ che vai và gối.",en:"View over the whole bay. Cover shoulders and knees."}],
+["11:30","food",{vi:"Ăn trưa: mì Quảng",en:"Lunch: mì Quảng noodles"}],
+["13:00","rest",{vi:"Nhận phòng khách sạn gần biển Mỹ Khê, nghỉ trưa",en:"Check in near Mỹ Khê beach, rest"}],
+["16:30","see",{vi:"Tắm biển Mỹ Khê",en:"Swim at Mỹ Khê beach"},{vi:"Nắng dịu sau 16 giờ. Chỉ tắm ở khu có cứu hộ.",en:"Sun softens after 4 pm. Swim only where lifeguards are."}],
+["19:00","food",{vi:"Ăn tối: hải sản ven biển",en:"Dinner: seafood by the beach"}],
+["20:30","see",{vi:"Dạo sông Hàn, ngắm Cầu Rồng lên đèn, cầu Tình Yêu",en:"Hàn River walk, Dragon Bridge lights, Love Bridge"},{vi:"Tối nay ngắm đèn, tối mai thứ Bảy mới xem phun lửa.",en:"Lights tonight; the fire show is tomorrow, Saturday."},{vi:"Khách sạn → sông Hàn ~10 phút",en:"Hotel → Hàn River ~10 min"}]],
+tips:{vi:["Mang áo che vai cho chùa Linh Ứng và đồ bơi cho buổi chiều."],en:["Bring a cover-up for the pagoda and swimwear for the afternoon."]}},
+{d:"2027-07-10",c:"dn",t:{vi:"Bà Nà Hills, tối xem Cầu Rồng phun lửa",en:"Bà Nà Hills, then the Dragon Bridge fire show"},
+it:[
+["06:30","food",{vi:"Ăn sáng tại khách sạn",en:"Breakfast at the hotel"}],
+["07:15","move",{vi:"Xe đi Bà Nà Hills",en:"Coach to Bà Nà Hills"},null,{vi:"Mỹ Khê → Bà Nà ~50 phút",en:"Mỹ Khê → Bà Nà ~50 min"}],
+["08:30","see",{vi:"Đi cáp treo lên núi, chụp ảnh Cầu Vàng",en:"Cable car up, photos on the Golden Bridge"},{vi:"Thứ Bảy đông khách, lên Cầu Vàng trước 9:30 khi còn vắng.",en:"Saturdays are busy, reach the bridge before 9:30 while it is quiet."}],
+["10:30","see",{vi:"Làng Pháp, vườn hoa Le Jardin, hầm rượu Debay",en:"French Village, Le Jardin gardens, Debay wine cellar"}],
+["12:00","food",{vi:"Ăn trưa buffet trên Bà Nà",en:"Buffet lunch on the mountain"}],
+["13:30","see",{vi:"Fantasy Park: trò chơi trong nhà",en:"Fantasy Park indoor games"},{vi:"Người lớn tuổi có thể ngồi nghỉ ở quán cà phê.",en:"Older relatives can relax at a café."}],
+["15:30","move",{vi:"Cáp treo xuống, xe về khách sạn",en:"Cable car down, coach back"},null,{vi:"Bà Nà → Mỹ Khê ~50 phút",en:"Bà Nà → Mỹ Khê ~50 min"}],
+["19:00","food",{vi:"Ăn tối gần sông Hàn: bánh tráng cuốn thịt heo",en:"Dinner near the Hàn River: rice-paper rolls with pork"}],
+["20:30","move",{vi:"Ra bờ sông Hàn, đứng gần đầu Cầu Rồng",en:"Walk to the riverbank near the dragon's head"},{vi:"Đến sớm 30 phút để có chỗ đứng cho cả đoàn.",en:"Arrive 30 minutes early to get space for the group."}],
+["21:00","see",{vi:"Xem Cầu Rồng phun lửa, phun nước",en:"Watch the Dragon Bridge breathe fire and water"},{vi:"Khoảng 15 phút. Đêm cuối, chụp ảnh cả đoàn.",en:"About 15 minutes. Last night: group photo!"}]],
+tips:{vi:["Trên núi mát hơn dưới biển khoảng 8°C, mang áo khoác mỏng.","Phần phun nước làm ướt người đứng gần đầu rồng, mang áo mưa mỏng hoặc đứng xa một chút.","Chọn điểm hẹn cả đoàn sau màn phun lửa vì rất đông."],en:["The mountain is about 8°C cooler, bring a light jacket.","The water spray soaks people near the head, bring a poncho or stand back.","Agree on a meeting point after the show, it gets very crowded."]}},
+{d:"2027-07-11",c:"dn",t:{vi:"Mua quà, bay về chia 2 tốp",en:"Gift shopping, fly home in 2 groups"},
+it:[
+["07:00","food",{vi:"Ăn sáng tại khách sạn",en:"Breakfast at the hotel"}],
+["08:30","see",{vi:"Mua quà ở chợ Hàn",en:"Gift shopping at Hàn market"},{vi:"Gợi ý: mực rim, chả bò, bánh khô mè. Hỏi giá trước khi mua.",en:"Ideas: candied squid, beef sausage, sesame crackers. Ask prices first."}],
+["10:30","rest",{vi:"Về trả phòng",en:"Check out"}],
+["11:00","move",{vi:"Xe ra sân bay Đà Nẵng",en:"Coach to Da Nang airport"},null,{vi:"Mỹ Khê → sân bay ~15 phút",en:"Mỹ Khê → airport ~15 min"}],
+["13:00","fly",{vi:"Tốp 1 bay về TP.HCM",en:"Group 1 flies to Ho Chi Minh City"},{vi:"Khoảng 1 giờ 20 phút.",en:"About 1 h 20 min."}],
+["14:30","fly",{vi:"Tốp 2 bay về Cần Thơ",en:"Group 2 flies to Can Tho"},{vi:"Khoảng 1 giờ 30 phút. Tốp này chờ ở sân bay lâu hơn.",en:"About 1 h 30 min. This group waits longer at the airport."}]],
+tips:{vi:["Kiểm tra mình thuộc tốp nào trước khi ra sân bay.","Hành lý ký gửi có quà thì nhớ cân trước."],en:["Check which group you're in before leaving.","Weigh checked bags full of gifts beforehand."]}}];
+
+const P=[
+["marble",{vi:"Ngũ Hành Sơn",en:"Marble Mountains"},{vi:"Ngày 1 · chùa và hang động",en:"Day 1 · pagodas and caves"}],
+["hoian",{vi:"Phố cổ Hội An",en:"Hoi An old town"},{vi:"Ngày 1–2 · đèn lồng, sông Hoài",en:"Days 1–2 · lanterns, Hoài River"}],
+["basket",{vi:"Rừng dừa Bảy Mẫu",en:"Bảy Mẫu coconut forest"},{vi:"Ngày 2 · thuyền thúng",en:"Day 2 · basket boats"}],
+["linhung",{vi:"Chùa Linh Ứng, Sơn Trà",en:"Linh Ứng pagoda, Sơn Trà"},{vi:"Ngày 3 · tượng Phật Quan Âm",en:"Day 3 · Lady Buddha statue"}],
+["beach",{vi:"Biển Mỹ Khê",en:"Mỹ Khê beach"},{vi:"Ngày 3 · cát trắng, sóng êm",en:"Day 3 · white sand, gentle waves"}],
+["dragon",{vi:"Cầu Rồng, sông Hàn",en:"Dragon Bridge, Hàn River"},{vi:"Ngày 4 · phun lửa 21:00 thứ Bảy",en:"Day 4 · fire show 9 pm Saturday"}],
+["golden",{vi:"Cầu Vàng, Bà Nà",en:"Golden Bridge, Bà Nà"},{vi:"Ngày 4 · đôi bàn tay khổng lồ",en:"Day 4 · the giant stone hands"}]];
+/*G*/const G={"golden": [["img/g/golden-0.jpg", "Golden_Bridge_at_Ba_Na_Hills_20250718.jpg"]], "hoian": [["img/g/hoian-0.jpg", "Hoi_An_lantern_lights_(39513532072).jpg"]], "marble": [["img/g/marble-0.jpg", "Marble_Mountains,_Vietnam.jpg"]], "beach": [["img/g/beach-0.jpg", "My_Khe_Beach_Da_Nang.jpg"]], "dragon": [["img/g/dragon-0.jpg", "Dragon_Bridge,_Da_Nang,_2026_04_30_Reunification_Day_anniversary.jpg"]], "basket": [["img/g/basket-0.jpg", "Basket_boat.JPG"]], "linhung": [["img/g/linhung-0.jpg", "Lady_Buddha_Da_Nang_5.jpg"]], "f_miquang": [["img/g/f_miquang-0.jpg", "Mì_Quảng.jpg"]], "f_caolau": [["img/g/f_caolau-0.jpg", "Cao_lầu_Hội_An_(2024).jpg"]], "f_banhxeo": [["img/g/f_banhxeo-0.jpg", "Bánh_xèo_1.jpg"]], "f_btc": [], "f_whiterose": [], "f_banhmi": [], "f_seafood": [], "f_banhbeo": [], "f_bunmam": []};/*G*/
+
+
+const MB={vi:{b:"Sáng",l:"Trưa",d:"Tối"},en:{b:"Breakfast",l:"Lunch",d:"Dinner"}};
+const v=(a,b)=>({vi:a,en:b});
+const F=[
+[ ["b","06:30",v("Ăn nhẹ ở sân bay Cần Thơ","Snack at Can Tho airport"),v("Quầy ăn trong nhà ga, ăn trước khi lên máy bay.","Food counters in the terminal, before boarding."),"f_banhmi",[[v("Phở bò","Beef phở"),"~80k"],[v("Bánh mì","Bánh mì"),"~50k"],[v("Cà phê sữa đá","Iced milk coffee"),"~45k"]],"Can Tho International Airport"],
+  ["l","12:00",v("Cơm gà Bà Buội, Hội An","Bà Buội chicken rice, Hoi An"),v("Quán lâu đời trong phố cổ, món đặc sản Hội An.","Long-running old town shop, a Hội An classic."),"f_comga",[[v("Cơm gà xé","Shredded chicken rice"),"~50k"],[v("Cơm gà đùi","Chicken leg rice"),"~70k"],[v("Súp gà, đu đủ bóp","Chicken soup, papaya salad"),"kèm"]],"Com ga Ba Buoi Hoi An"],
+  ["d","18:00",v("Cao lầu và bánh bao bánh vạc","Cao lầu and white rose dumplings"),v("Ăn sớm trong phố cổ để kịp show Ký ức Hội An lúc 20:00.","Early dinner in the old town to make the 8 pm show."),"f_caolau",[[v("Cao lầu","Cao lầu noodles"),"~40k"],[v("Hoành thánh chiên","Fried wontons"),"~60k"],[v("Bánh bao bánh vạc (hoa hồng trắng)","White rose dumplings"),"~50k"]],"Cao lau Hoi An"] ],
+[ ["b","07:00",v("Bánh mì Phượng","Bánh mì Phượng"),v("Tiệm bánh mì nổi tiếng nhất Hội An. Nên đặt trước cho cả đoàn.","Hội An's most famous bánh mì. Pre-order for the group."),"f_banhmi",[[v("Bánh mì thập cẩm","Mixed bánh mì"),"~35k"],[v("Bánh mì gà","Chicken bánh mì"),"~35k"],[v("Sinh tố","Fruit smoothie"),"~30k"]],"Banh mi Phuong Hoi An"],
+  ["l","11:30",v("Quán quê ở Cẩm Thanh","Countryside eatery, Cẩm Thanh"),v("Ăn ngay sau khi đi thuyền thúng ở rừng dừa.","Right after the basket-boat ride."),"f_banhxeo",[[v("Bánh xèo","Bánh xèo pancakes"),"~60k/đĩa"],[v("Cá kho tộ","Clay-pot fish"),"~120k"],[v("Canh chua, rau muống xào","Sour soup, stir-fried greens"),"~80k"]],"Cam Thanh Hoi An restaurant"],
+  ["d","18:30",v("Bữa tối cả đoàn ven sông Hoài","Group dinner by the Hoài River"),v("Đặt bàn dài, ăn xong đi thả đèn hoa đăng.","Long table, then the lantern boat."),"f_whiterose",[[v("Gỏi xoài tôm","Mango shrimp salad"),"~120k"],[v("Cá nướng lá chuối","Fish grilled in banana leaf"),"~180k"],[v("Bánh bao bánh vạc","White rose dumplings"),"~50k"],[v("Lẩu hải sản","Seafood hotpot"),"~350k/nồi"]],"Hoai River restaurant Hoi An"] ],
+[ ["b","07:00",v("Buffet sáng khách sạn Hội An","Hotel breakfast, Hoi An"),v("Thường có sẵn trong giá phòng.","Usually included in the room rate."),"",[[v("Buffet sáng","Breakfast buffet"),"kèm phòng"]],""],
+  ["l","11:30",v("Mì Quảng Bà Mua, Đà Nẵng","Mì Quảng Bà Mua, Da Nang"),v("Chuỗi mì Quảng quen thuộc của Đà Nẵng.","A well-known Da Nang mì Quảng chain."),"f_miquang",[[v("Mì Quảng tôm thịt","Shrimp & pork mì Quảng"),"~40k"],[v("Mì Quảng gà","Chicken mì Quảng"),"~45k"],[v("Mì Quảng cá lóc","Snakehead fish mì Quảng"),"~45k"]],"Mi Quang Ba Mua Da Nang"],
+  ["d","19:00",v("Hải sản Bé Mặn","Bé Mặn seafood"),v("Quán hải sản bình dân ven biển Mỹ Khê, chọn hải sản tươi trong bể.","Casual beachside seafood, pick from the tanks."),"f_seafood",[[v("Ghẹ hấp","Steamed crab"),"~500k/kg"],[v("Mực nướng","Grilled squid"),"~400k/kg"],[v("Nghêu hấp sả","Clams with lemongrass"),"~80k"],[v("Cháo hàu","Oyster porridge"),"~60k"]],"Hai san Be Man Da Nang"] ],
+[ ["b","06:30",v("Buffet sáng khách sạn Đà Nẵng","Hotel breakfast, Da Nang"),v("Ăn sớm để kịp xe đi Bà Nà lúc 7:15.","Eat early for the 7:15 coach to Bà Nà."),"",[[v("Buffet sáng","Breakfast buffet"),"kèm phòng"]],""],
+  ["l","12:00",v("Buffet trưa trên Bà Nà","Buffet lunch at Bà Nà"),v("Nhà hàng buffet trên núi, thường mua kèm vé cáp treo.","Mountain-top buffet, often bundled with the cable car ticket."),"",[[v("Buffet Việt và Âu","Vietnamese & Western buffet"),"kèm vé combo"]],"Ba Na Hills buffet"],
+  ["d","19:00",v("Bánh tráng cuốn thịt heo Trần","Trần rice-paper rolls"),v("Gần sông Hàn, ăn xong đi bộ ra xem Cầu Rồng phun lửa.","Near the Hàn River, walk to the fire show after."),"f_btc",[[v("Bánh tráng cuốn thịt heo (suất)","Pork rice-paper rolls (set)"),"~130k"],[v("Bún mắm thịt heo","Bún mắm with pork"),"~50k"],[v("Mì Quảng","Mì Quảng"),"~50k"]],"Tran restaurant Da Nang banh trang cuon thit heo"] ],
+[ ["b","07:00",v("Bánh bèo, bún mắm ở chợ Hàn","Bánh bèo and bún mắm at Hàn market"),v("Ăn sáng kiểu Đà Nẵng rồi mua quà luôn.","Da Nang-style breakfast, then gift shopping."),"f_banhbeo",[[v("Bánh bèo","Bánh bèo rice cakes"),"~30k"],[v("Bún mắm nêm","Bún with anchovy sauce"),"~35k"],[v("Nước mía","Sugarcane juice"),"~15k"]],"Han Market Da Nang"],
+  ["l","11:15",v("Ăn trưa nhẹ ở sân bay Đà Nẵng","Light lunch at Da Nang airport"),v("Ăn trước khi 2 tốp chia nhau lên máy bay.","Before the two groups board."),"",[[v("Mì Quảng, cơm, phở","Mì Quảng, rice, phở"),"~90k"]],"Da Nang International Airport"] ]];
+
+const PT={dad:[16.0439,108.1993,{vi:"Sân bay ĐN",en:"DAD airport"},"r"],nhs:[16.0034,108.2637,{vi:"Ngũ Hành Sơn",en:"Marble Mtns"},"r"],pc:[15.8770,108.3260,{vi:"Phố cổ Hội An",en:"Hoi An old town"},"l"],rs:[15.8845,108.3530,{vi:"Legacy Resort",en:"Legacy Resort"},"t"],ky:[15.8735,108.3305,{vi:"Ký ức Hội An",en:"Memories show"},"b"],rd:[15.8770,108.3720,{vi:"Rừng dừa",en:"Coconut forest"},"b"],ab:[15.9140,108.3430,{vi:"Biển An Bàng",en:"An Bàng beach"},"t"],lu:[16.1003,108.2779,{vi:"Chùa Linh Ứng",en:"Linh Ứng pagoda"},"r"],mk:[16.0600,108.2470,{vi:"KS Mỹ Khê",en:"Mỹ Khê hotel"},"r"],cr:[16.0613,108.2274,{vi:"Cầu Rồng",en:"Dragon Bridge"},"l"],bn:[15.9977,107.9881,{vi:"Bà Nà Hills",en:"Bà Nà Hills"},"r"],ch:[16.0682,108.2242,{vi:"Chợ Hàn",en:"Hàn market"},"t"]};
+const M=[[1,"dad","nhs",20],[1,"nhs","pc",25],[1,"pc","rs",10],[1,"rs","ky",15],[2,"rs","rd",5],[2,"rs","ab",10],[3,"rs","lu",55],[3,"lu","mk",15],[3,"mk","cr",10],[4,"mk","bn",50],[4,"mk","cr",10],[5,"mk","ch",10],[5,"ch","dad",15]];
+
+const H=[
+{c:"ha",name:"Legacy Hội An Resort",d:{vi:"T4 7/7 → T6 9/7 · 2 đêm",en:"Wed 7 → Fri 9 Jul · 2 nights"},area:{vi:"Thôn 5, Cẩm Thanh, Hội An. Yên tĩnh giữa ruộng và rừng dừa, cách rừng dừa Bảy Mẫu ~5 phút, biển An Bàng ~4 km",en:"Hamlet 5, Cẩm Thanh, Hoi An. Quiet, among rice fields and coconut palms, ~5 min to the coconut forest, ~4 km to An Bàng beach"},io:{vi:"Từ 15:00 / trước 12:00",en:"From 3 pm / by 12 noon"},ex:{vi:"2 hồ bơi ngoài trời, xe trung chuyển miễn phí ra phố cổ và biển, đưa đón sân bay có phí (~500k/xe/chiều)",en:"2 outdoor pools, free shuttle to the old town and beach, paid airport transfer (~500k per car each way)"},q:"Legacy Hoi An Resort",rooms:[["Deluxe Garden View",{vi:"1 giường king hoặc 2 giường đơn",en:"1 king or 2 singles"},3],["Family Triple",{vi:"1 king + 1 giường đơn",en:"1 king + 1 single"},3],["Family Quadruple",{vi:"1 king + 2 giường đơn",en:"1 king + 2 singles"},4],["Superior Family Connecting",{vi:"2 phòng thông nhau, 1 queen + 2 đơn",en:"2 connecting rooms, 1 queen + 2 singles"},6],["Villa 4 phòng ngủ, hồ bơi riêng",{vi:"2 king + 4 giường đơn, hợp cho cả đoàn",en:"2 kings + 4 singles, fits a big group"},12]],src:"https://www.expedia.com/Da-Nang-Hotels-Legacy-Hoi-An-Resort.h6559422.Hotel-Information"},
+{c:"dn",name:"",d:{vi:"T6 9/7 → CN 11/7 · 2 đêm",en:"Fri 9 → Sun 11 Jul · 2 nights"},area:{vi:"Ven biển Mỹ Khê (đường Võ Nguyên Giáp), cách Cầu Rồng ~10 phút, sân bay ~15 phút",en:"On Mỹ Khê beach (Võ Nguyên Giáp St), ~10 min to the Dragon Bridge, ~15 min to the airport"},io:{vi:"14:00 / 12:00 (thường lệ)",en:"2 pm / 12 noon (usual)"},q:"My Khe Beach Da Nang"}];
+const bed=(x,y,w)=>`<rect x="${x}" y="${y}" width="${w}" height="56" rx="6" fill="#fff" stroke="#c9bfae"/><rect x="${x+4}" y="${y+4}" width="${w-8}" height="14" rx="4" fill="#bfe3e0"/><rect x="${x}" y="${y+24}" width="${w}" height="32" rx="6" fill="#fbe9b0"/>`;
+const RT=[
+["dbl",{vi:"Phòng đôi",en:"Double"},{vi:"1 giường lớn · 2 người",en:"1 large bed · 2 guests"},bed(55,22,70)],
+["twin",{vi:"Phòng 2 giường đơn",en:"Twin"},{vi:"2 giường đơn · 2 người",en:"2 single beds · 2 guests"},bed(30,22,44)+bed(106,22,44)],
+["tri",{vi:"Phòng 3 người",en:"Triple"},{vi:"1 giường lớn + 1 đơn, hoặc 3 đơn · 3 người",en:"1 large + 1 single, or 3 singles · 3 guests"},bed(20,22,70)+bed(118,22,44)],
+["fam",{vi:"Phòng family",en:"Family room"},{vi:"2 giường lớn · 4 người",en:"2 large beds · 4 guests"},bed(18,22,66)+bed(96,22,66)]];
+function hotels(){const t=T[L];
+  $("hotels").innerHTML=H.map(h=>`<div class="hc"><span class="pill ${h.c==="ha"?"ha":""}">${t[h.c]}</span><h3>${h.name||t.hotelTbd}</h3><dl><dt>${t.when}</dt><dd>${tx(h.d)}</dd><dt>${t.area}</dt><dd>${tx(h.area)}</dd><dt>${t.inout}</dt><dd>${tx(h.io)}</dd>${h.ex?`<dt>${t.amen}</dt><dd>${tx(h.ex)}</dd>`:""}</dl>${h.rooms?`<div class="hr"><b>${t.hroom}</b><ul>${h.rooms.map(([n,b,c])=>`<li><span>${n}</span><small>${tx(b)} · ${c} ${t.guests}</small></li>`).join("")}</ul><a href="${h.src}" target="_blank" rel="noopener">${t.roomPh}</a></div>`:""}<a class="map" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.q)}" target="_blank" rel="noopener">${t.map}</a></div>`).join("");
+  $("rtypes").innerHTML=RT.map(([k,n,c,svg])=>`<div class="rc"><svg viewBox="0 0 180 100" role="img" aria-label="${tx(n)}"><rect x="6" y="8" width="168" height="86" rx="8" fill="none" stroke="#e0d6c4"/>${svg}</svg><b>${tx(n)}</b><span>${tx(c)}</span></div>`).join("")}
+const K={vi:["CCCD hoặc giấy khai sinh (trẻ em)","Đồ bơi, kính bơi","Kem chống nắng, nón, kính râm","Áo khoác mỏng cho Bà Nà","Giày đi bộ, dép","Thuốc cá nhân, thuốc say xe","Sạc dự phòng","Túi chống nước cho điện thoại"],
+en:["ID card or birth certificate (kids)","Swimwear, goggles","Sunscreen, hat, sunglasses","Light jacket for Bà Nà","Walking shoes, sandals","Personal meds, motion sickness pills","Power bank","Waterproof phone pouch"]};
+
+let L="vi";try{L=localStorage.getItem("dn-lang")||"vi"}catch(e){}
+let sel=0;
+const $=id=>document.getElementById(id);
+const tx=o=>o?o[L]:"";
+const wd={vi:["CN","Thứ 2","Thứ 3","Thứ 4","Thứ 5","Thứ 6","Thứ 7"],en:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]};
+const dt=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const fd=s=>{const x=dt(s);return wd[L][x.getDay()]+" "+x.getDate()+"/"+(x.getMonth()+1)};
+
+function count(){
+  const ms=new Date(2027,6,7,7,0)-new Date();const t=T[L];
+  if(ms<=0){$("count").innerHTML=`<div><b>✓</b><span>${t.gone}</span></div>`;return}
+  const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+  $("count").innerHTML=[[d,t.days],[h,t.hours],[m,t.mins]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
+}
+function route(){const t=T[L];$("route").innerHTML=[t.ct,"✈",t.ha+" · 2",t.dn+" · 2","✈",t.hcm+" / "+t.ct].map(x=>x==="✈"?`<span aria-hidden="true">→</span>`:`<i>${x}</i>`).join("")}
+function tabs(){
+  $("tabs").innerHTML=D.map((d,i)=>`<button role="tab" id="tab${i}" aria-selected="${i===sel}"><b>${T[L].day} ${i+1}</b><span>${fd(d.d)} · ${T[L][d.c]}</span></button>`).join("");
+  D.forEach((d,i)=>$("tab"+i).onclick=()=>{sel=i;tabs();day()});
+}
+function day(){
+  const d=D[sel];
+  $("day").innerHTML=`<div class="dayhead"><h3>${tx(d.t)}</h3><span class="pill ${d.c==="ha"?"ha":""}">${T[L][d.c]} · ${fd(d.d)}</span></div>
+  <div class="daygrid"><ol class="tl">${d.it.map(([tm,k,w,det,mv])=>`<li><time>${tm}</time><span class="dot ${k}"></span><div><div class="what">${tx(w)}</div>${det?`<div class="det">${tx(det)}</div>`:""}${mv?`<span class="mv">${tx(mv)}</span>`:""}</div></li>`).join("")}</ol>
+  <aside class="tip"><h3>${T[L].tips}</h3><ul>${d.tips[L].map(x=>`<li>${x}</li>`).join("")}</ul></aside></div>`;
+}
+function gal(){$("gal").innerHTML=P.filter(([k])=>G[k]&&G[k].length).map(([k,n,c])=>`<figure><button class="ph" id="ph_${k}" aria-label="${tx(n)}: ${T[L].view}"><img src="${G[k][0][0]}" alt="${tx(n)}" loading="lazy" width="960" height="640"><span class="cnt">${G[k].length} ${T[L].photos}</span></button><figcaption><b>${tx(n)}</b><span>${tx(c)}</span></figcaption></figure>`).join("");
+  P.forEach(([k])=>{const b=$("ph_"+k);if(b)b.onclick=()=>openLb(k,0)})}
+let lbK=null,lbI=0,lbBack=null;
+function openLb(k,i){lbK=k;lbBack=document.activeElement;const pl=P.find(x=>x[0]===k);$("lbT").textContent=tx(pl[1]);
+  $("lbS").innerHTML=G[k].map(([src,f],j)=>`<figure class="sl"><img src="${src}" alt="${tx(pl[1])} ${j+1}"><figcaption><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f)}" target="_blank" rel="noopener">${T[L].cr}: Wikimedia Commons</a></figcaption></figure>`).join("");
+  $("lb").hidden=false;document.body.style.overflow="hidden";go(i,false);$("lbX").focus()}
+function go(i,sm=true){const n=G[lbK].length;lbI=(i+n)%n;const el=$("lbS").children[lbI];$("lbS").scrollTo({left:el.offsetLeft,behavior:sm&&!matchMedia("(prefers-reduced-motion:reduce)").matches?"smooth":"auto"});$("lbC").textContent=(lbI+1)+" / "+n}
+function closeLb(){$("lb").hidden=true;document.body.style.overflow="";lbK=null;lbBack&&lbBack.focus()}
+function menu(){const t=T[L];
+  $("menu").innerHTML=F.map((ms,di)=>`<div class="fday"><h3>${t.day} ${di+1} · ${fd(D[di].d)}</h3><div class="fmeals">${ms.map((m,mi)=>{const ph=G[m[4]]&&G[m[4]][0];return `<button class="meal" id="ml${di}_${mi}">${ph?`<img src="${ph[0]}" alt="" loading="lazy">`:`<span class="noimg">${MB[L][m[0]]}</span>`}<span class="k">${MB[L][m[0]]} · ${m[1]}</span><b>${tx(m[2])}</b><span class="d">${tx(m[3])}</span></button>`}).join("")}</div></div>`).join("");
+  F.forEach((ms,di)=>ms.forEach((m,mi)=>$(`ml${di}_${mi}`).onclick=()=>openMenu(di,mi)))}
+function openMenu(di,mi){const m=F[di][mi],t=T[L];lbBack=document.activeElement;
+  $("mdT").textContent=tx(m[2]);
+  const ph=(G[m[4]]||[]);
+  $("mdB").innerHTML=`<p>${MB[L][m[0]]} · ${m[1]} · ${t.day} ${di+1}</p><p>${tx(m[3])}</p>
+  <details class="mnu"><summary>${t.showMenu} (${m[5].length} ${t.dishes})</summary><ul>${m[5].map(([d])=>`<li>${tx(d)}</li>`).join("")}</ul></details>
+  ${ph.length?`<div class="mph">${ph.map(([src,f])=>`<figure><img src="${src}" alt=""><figcaption><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f)}" target="_blank" rel="noopener">${t.cr}: Wikimedia Commons</a></figcaption></figure>`).join("")}</div>`:""}
+  ${m[6]?`<a class="map" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(m[6])}" target="_blank" rel="noopener">${t.map}</a>`:""}
+  <p class="note">${t.menuNote}</p>`;
+  $("md").hidden=false;document.body.style.overflow="hidden";$("mdX").focus()}
+function closeMd(){$("md").hidden=true;document.body.style.overflow="";lbBack&&lbBack.focus()}
+let leg=0;
+function moves(){const t=T[L];
+  $("moves").innerHTML=`<div class="mapwrap"><svg id="msvg" viewBox="0 0 640 520" role="img" aria-label="${t.mapLbl}"></svg><ol class="legs" id="legs">${M.map(([d,a,b,mn],i)=>`<li><button id="lg${i}" aria-pressed="${i===leg}"><span class="ld">${t.day} ${d}</span><span class="ln">${tx(PT[a][2])} → ${tx(PT[b][2])}</span><span class="bar" style="width:${Math.max(22,mn/55*100)}%">${mn} ${t.min}</span></button></li>`).join("")}</ol></div><div class="legd" id="legd"></div>`;
+  M.forEach((x,i)=>$("lg"+i).onclick=()=>{leg=i;moves()});
+  const X=lon=>20+(lon-107.94)/(108.43-107.94)*600,Y=lat=>20+(16.13-lat)/(16.13-15.83)*480;
+  const [d,a,b,mn]=M[leg];
+  let g=`<rect width="640" height="520" fill="#f3f8f6"/>`;
+  g+=M.map(([,p,q],i)=>`<line x1="${X(PT[p][1])}" y1="${Y(PT[p][0])}" x2="${X(PT[q][1])}" y2="${Y(PT[q][0])}" stroke="#cfe3df" stroke-width="3"/>`).join("");
+  g+=`<line x1="${X(PT[a][1])}" y1="${Y(PT[a][0])}" x2="${X(PT[b][1])}" y2="${Y(PT[b][0])}" stroke="#e48888" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 10"/>`;
+  g+=Object.entries(PT).map(([k,[la,lo,n,dr]])=>{const on=k===a||k===b,x=X(lo),y=Y(la);const tx_=dr==="r"?x+12:dr==="l"?x-12:x,ty=dr==="t"?y-14:dr==="b"?y+24:y+5,an=dr==="r"?"start":dr==="l"?"end":"middle";return `<circle cx="${x}" cy="${y}" r="${on?9:6}" fill="${on?"#e48888":"#3f7f80"}" stroke="#fff" stroke-width="2"/><text x="${tx_}" y="${ty}" text-anchor="${an}" font-size="${on?17:14}" font-weight="${on?800:500}" fill="#3b3a46" paint-order="stroke" stroke="#f3f8f6" stroke-width="4">${tx(n)}</text>`}).join("");
+  $("msvg").innerHTML=g;
+  $("legd").innerHTML=`<b>${t.day} ${d}: ${tx(PT[a][2])} → ${tx(PT[b][2])}</b> · ~${mn} ${t.min} <a class="map" href="https://www.google.com/maps/dir/?api=1&origin=${PT[a][0]},${PT[a][1]}&destination=${PT[b][0]},${PT[b][1]}&travelmode=driving" target="_blank" rel="noopener">${t.route}</a>`;
+}
+let packed={};try{packed=JSON.parse(localStorage.getItem("dn-pack")||"{}")}catch(e){}
+function pack(){$("pack").innerHTML=K[L].map((x,i)=>`<li><label><input type="checkbox" id="pk${i}" ${packed[i]?"checked":""}> ${x}</label></li>`).join("");
+  K[L].forEach((x,i)=>$("pk"+i).onchange=e=>{packed[i]=e.target.checked;try{localStorage.setItem("dn-pack",JSON.stringify(packed))}catch(err){}})}
+function sos(){const t=T[L];$("sos").innerHTML=[[t.police,"113"],[t.fire,"114"],[t.amb,"115"]].map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join("")}
+function render(){
+  document.documentElement.lang=L;
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=T[L][e.dataset.t]);
+  $("lvi").setAttribute("aria-pressed",L==="vi");$("len").setAttribute("aria-pressed",L==="en");
+  count();route();tabs();day();gal();hotels();menu();moves();pack();sos();
+}
+$("mdX").onclick=closeMd;$("md").onclick=e=>{if(e.target.id==="md")closeMd()};document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("md").hidden)closeMd()});
+$("lbX").onclick=closeLb;$("lbP").onclick=()=>go(lbI-1);$("lbN").onclick=()=>go(lbI+1);
+$("lb").onclick=e=>{if(e.target.id==="lb"||e.target.classList.contains("sl"))closeLb()};
+let st0;$("lbS").addEventListener("scroll",()=>{clearTimeout(st0);st0=setTimeout(()=>{if(!lbK)return;const i=Math.round($("lbS").scrollLeft/$("lbS").clientWidth);if(i!==lbI){lbI=i;$("lbC").textContent=(i+1)+" / "+G[lbK].length}},80)});
+document.addEventListener("keydown",e=>{if(!lbK)return;if(e.key==="Escape")closeLb();else if(e.key==="ArrowLeft")go(lbI-1);else if(e.key==="ArrowRight")go(lbI+1)});
+const setL=l=>{L=l;try{localStorage.setItem("dn-lang",l)}catch(e){}render()};
+$("lvi").onclick=()=>setL("vi");$("len").onclick=()=>setL("en");
+const td=new Date();D.forEach((d,i)=>{const x=dt(d.d);if(x.toDateString()===td.toDateString())sel=i});
+if(location.hash==="#ban-in"){document.body.classList.add("pr");
+  const one=i=>{sel=i;day();return `<div class="pday">${$("day").innerHTML}</div>`};
+  render();$("day").innerHTML=D.map((_,i)=>one(i)).join("");
+  F.forEach((ms,di)=>ms.forEach((m,mi)=>{const b=$(`ml${di}_${mi}`);if(b)b.insertAdjacentHTML("beforeend",`<span class="dl">${m[5].map(([d])=>tx(d)).join(" · ")}</span>`)}));
+}else{render();setInterval(count,30000);}
+}
+</script>
+</body>
+</html>
