@@ -181,7 +181,7 @@ details{margin-top:8px}
 <body>
 <nav class="top">
   <div class="scroll">
-    <a href="#lich" data-t="navPlan">Lịch trình</a><a href="#ks" data-t="navHotel">Khách sạn</a><a href="#an" data-t="navFood">Ăn uống</a><a href="#dichuyen" data-t="navMove">Di chuyển</a><a href="#chuanbi" data-t="navPrep">Chuẩn bị</a>
+    <a href="#lich" data-t="navPlan">Lịch trình</a><a href="#ks" data-t="navHotel">Lưu trú</a><a href="#an" data-t="navFood">Ẩm thực</a><a href="#dichuyen" data-t="navMove">Di chuyển</a><a href="#chuanbi" data-t="navPrep">Chuẩn bị</a>
   </div>
   <div class="lang" role="group" aria-label="Ngôn ngữ / Language"><button id="lvi" aria-pressed="true">VI</button><button id="len" aria-pressed="false">EN</button></div>
 </nav>
@@ -200,45 +200,45 @@ details{margin-top:8px}
 </header>
 
 <section id="lich" class="band"><div class="wrap">
-  <h2 data-t="planH">Lịch trình từng ngày</h2>
+  <h2 data-t="planH">Lịch trình chi tiết</h2>
   <div class="tabs" role="tablist" id="tabs"></div>
   <div id="day"></div>
 </div></section>
 
 <section id="ks" class="band" style="background:var(--seaSoft)"><div class="wrap">
-  <h2 data-t="hotelH">Ở đâu</h2>
+  <h2 data-t="hotelH">Thông tin lưu trú</h2>
   <div class="hgrid" id="hotels"></div>
-  <h3 style="margin:26px 0 12px" data-t="roomsH">Các loại phòng</h3>
+  <h3 style="margin:26px 0 12px" data-t="roomsH">Hạng phòng</h3>
   <div class="rgrid" id="rtypes"></div>
   <p class="note" data-t="hotelNote">Hội An dự kiến ở Legacy Hội An Resort, Đà Nẵng chưa chốt. Hình loại phòng là sơ đồ giường.</p>
 </div></section>
 
 <section id="an" class="band"><div class="wrap">
-  <h2 data-t="foodH">Ăn gì, ở đâu</h2>
+  <h2 data-t="foodH">Ẩm thực theo ngày</h2>
   <div id="menu"></div>
   <p class="note" data-t="foodNote">Bấm vào từng bữa để xem thực đơn và ảnh món. Quán là gợi ý, đoàn 10 đến 15 người nên đặt bàn trước 1 ngày.</p>
 </div></section>
 
 <section id="dichuyen" class="band" style="background:var(--seaSoft)"><div class="wrap">
-  <h2 data-t="moveH">Bản đồ lộ trình</h2>
+  <h2 data-t="moveH">Lộ trình di chuyển</h2>
   <div id="moves"></div>
   <p class="note" data-t="moveNote">Bấm từng chặng để xem trên sơ đồ. Vị trí theo tọa độ thật, đường nối là đường thẳng; bấm Xem đường đi để mở chỉ đường từng ngã rẽ. Thời gian ước tính bằng xe 29 chỗ.</p>
 </div></section>
 
 <section id="chuanbi" class="band prep"><div class="wrap">
-  <h2 data-t="prepH">Chuẩn bị trước khi đi</h2>
+  <h2 data-t="prepH">Chuẩn bị hành trình</h2>
   <div class="cols3">
     <div>
-      <h3 data-t="wxH">Thời tiết đầu tháng 7</h3>
+      <h3 data-t="wxH">Thời tiết tham khảo đầu tháng 7</h3>
       <p class="big">29–35°C</p>
       <p data-t="wx">Mùa khô, nắng gắt, ít mưa, biển êm. Rất hợp tắm biển, nhưng nhớ kem chống nắng, nón và uống nhiều nước.</p>
     </div>
     <div>
-      <h3 data-t="packH">Đồ cần mang</h3>
+      <h3 data-t="packH">Hành lý cần chuẩn bị</h3>
       <ul class="chk" id="pack"></ul>
     </div>
     <div>
-      <h3 data-t="sosH">Số khẩn cấp</h3>
+      <h3 data-t="sosH">Liên hệ khẩn cấp</h3>
       <table><tbody id="sos"></tbody></table>
       <p class="note" data-t="leadNote">Trưởng đoàn và hướng dẫn viên: sẽ bổ sung khi chốt.</p>
     </div>
@@ -256,9 +256,9 @@ details{margin-top:8px}
 <script>
 {
 const T={
-vi:{navPlan:"Lịch trình",navPlaces:"Điểm đến",navFood:"Ăn uống",navHotel:"Khách sạn",hotelH:"Ở đâu",roomsH:"Các loại phòng",hotelNote:"Hội An dự kiến ở Legacy Hội An Resort, Đà Nẵng chưa chốt. Hình loại phòng là sơ đồ giường.",amen:"Tiện ích",hroom:"Loại phòng ở resort",guests:"khách",roomSoon:"Sơ đồ giường của phòng. Ảnh thật của phòng sẽ được cập nhật sau.",hotelTbd:"Khách sạn: đang chọn",when:"Ngày ở",area:"Khu vực",inout:"Nhận / trả phòng",inoutV:"14:00 / 12:00 (thường lệ)",map:"Mở bản đồ",navMove:"Di chuyển",navPrep:"Chuẩn bị",title:"Du lịch gia đình Đà Nẵng Hội An",sub:"5 ngày 4 đêm sau đám cưới: 2 đêm Hội An, 2 đêm biển Đà Nẵng. Thứ Tư 7/7 đến Chủ Nhật 11/7/2027, có tối thứ Bảy xem Cầu Rồng phun lửa.",sampleNote:"Ngày, giờ bay và quán ăn đang là dự kiến, sẽ cập nhật khi chốt.",planH:"Lịch trình từng ngày",placesH:"Những nơi cả nhà sẽ ghé",drawNote:"Bấm vào ảnh để xem phóng to, vuốt hoặc bấm mũi tên để xem các ảnh khác. Ảnh từ Wikimedia Commons.",cr:"Nguồn ảnh",view:"xem ảnh",photos:"ảnh",foodH:"Ăn gì, ở đâu",foodNote:"Bấm vào từng bữa để xem thực đơn và ảnh món. Quán là gợi ý, đoàn 10 đến 15 người nên đặt bàn trước 1 ngày.",dish:"Món",price:"Giá khoảng",showMenu:"Xem menu",dishes:"món",menuNote:"Menu đang cập nhật theo quán. Ảnh hiện tại là món ăn minh họa, không phải ảnh của quán.",moveH:"Bản đồ lộ trình",mapLbl:"Sơ đồ các điểm đến",route:"Xem đường đi chi tiết ↗",moveNote:"Bấm từng chặng để xem trên sơ đồ. Vị trí theo tọa độ thật, đường nối là đường thẳng; bấm Xem đường đi để mở chỉ đường từng ngã rẽ. Thời gian ước tính bằng xe 29 chỗ.",prepH:"Chuẩn bị trước khi đi",wxH:"Thời tiết đầu tháng 7",wx:"Mùa khô, nắng gắt, ít mưa, biển êm. Rất hợp tắm biển, nhưng nhớ kem chống nắng, nón và uống nhiều nước.",packH:"Đồ cần mang",sosH:"Số khẩn cấp",leadNote:"Trưởng đoàn và hướng dẫn viên: sẽ bổ sung khi chốt.",src:"Lịch trình tham khảo:",foot:"Trang này dành cho cả nhà xem. Chi phí và mã đặt chỗ nằm ở trang riêng của người tổ chức.",
+vi:{navPlan:"Lịch trình",navPlaces:"Điểm đến",navFood:"Ẩm thực",navHotel:"Lưu trú",hotelH:"Thông tin lưu trú",roomsH:"Hạng phòng",hotelNote:"Hội An dự kiến ở Legacy Hội An Resort, Đà Nẵng chưa chốt. Hình loại phòng là sơ đồ giường.",amen:"Tiện ích",hroom:"Hạng phòng tại resort",guests:"khách",roomSoon:"Sơ đồ giường của phòng. Ảnh thật của phòng sẽ được cập nhật sau.",hotelTbd:"Khách sạn: đang chọn",when:"Ngày ở",area:"Khu vực",inout:"Nhận / trả phòng",inoutV:"14:00 / 12:00 (thường lệ)",map:"Mở bản đồ",navMove:"Di chuyển",navPrep:"Chuẩn bị",title:"Du lịch gia đình Đà Nẵng Hội An",sub:"5 ngày 4 đêm sau đám cưới: 2 đêm Hội An, 2 đêm biển Đà Nẵng. Thứ Tư 7/7 đến Chủ Nhật 11/7/2027, có tối thứ Bảy xem Cầu Rồng phun lửa.",sampleNote:"Ngày, giờ bay và quán ăn đang là dự kiến, sẽ cập nhật khi chốt.",planH:"Lịch trình chi tiết",placesH:"Những nơi cả nhà sẽ ghé",drawNote:"Bấm vào ảnh để xem phóng to, vuốt hoặc bấm mũi tên để xem các ảnh khác. Ảnh từ Wikimedia Commons.",cr:"Nguồn ảnh",view:"xem ảnh",photos:"ảnh",foodH:"Ẩm thực theo ngày",foodNote:"Bấm vào từng bữa để xem thực đơn và ảnh món. Quán là gợi ý, đoàn 10 đến 15 người nên đặt bàn trước 1 ngày.",dish:"Món",price:"Giá khoảng",showMenu:"Xem menu",dishes:"món",menuNote:"Menu đang cập nhật theo quán. Ảnh hiện tại là món ăn minh họa, không phải ảnh của quán.",moveH:"Lộ trình di chuyển",mapLbl:"Sơ đồ các điểm đến",route:"Xem đường đi chi tiết ↗",moveNote:"Bấm từng chặng để xem trên sơ đồ. Vị trí theo tọa độ thật, đường nối là đường thẳng; bấm Xem đường đi để mở chỉ đường từng ngã rẽ. Thời gian ước tính bằng xe 29 chỗ.",prepH:"Chuẩn bị hành trình",wxH:"Thời tiết tham khảo đầu tháng 7",wx:"Mùa khô, nắng gắt, ít mưa, biển êm. Rất hợp tắm biển, nhưng nhớ kem chống nắng, nón và uống nhiều nước.",packH:"Hành lý cần chuẩn bị",sosH:"Liên hệ khẩn cấp",leadNote:"Trưởng đoàn và hướng dẫn viên: sẽ bổ sung khi chốt.",src:"Lịch trình tham khảo:",foot:"Trang này dành cho cả nhà xem. Chi phí và mã đặt chỗ nằm ở trang riêng của người tổ chức.",
 days:"ngày",hours:"giờ",mins:"phút",gone:"Chúc cả nhà đi vui!",day:"Ngày",tips:"Lưu ý trong ngày",min:"phút",police:"Công an",fire:"Cứu hỏa",amb:"Cấp cứu",dn:"Đà Nẵng",ha:"Hội An",ct:"Cần Thơ",hcm:"TP.HCM",split:"chia 2 tốp"},
-en:{navPlan:"Itinerary",navPlaces:"Places",navFood:"Food",navHotel:"Hotels",hotelH:"Where we stay",roomsH:"Room types",hotelNote:"Hoi An: Legacy Hoi An Resort (planned). Da Nang not chosen yet. Room pictures are bed layouts.",amen:"Facilities",hroom:"Resort room types",guests:"guests",roomSoon:"Bed layout of the room. Real room photos will be added later.",hotelTbd:"Hotel: being chosen",when:"Dates",area:"Area",inout:"Check-in / out",inoutV:"2 pm / 12 noon (usual)",map:"Open map",navMove:"Getting around",navPrep:"Prepare",title:"Family trip to Da Nang & Hoi An",sub:"5 days, 4 nights after the wedding: 2 nights in Hoi An, 2 nights by the beach in Da Nang. Wednesday 7 to Sunday 11 July 2027, with Saturday night at the Dragon Bridge fire show.",sampleNote:"Dates, flight times and restaurants are tentative and will be updated once booked.",planH:"Day by day",placesH:"Where we're going",drawNote:"Tap a photo to open it, then swipe or use the arrows for more. Photos from Wikimedia Commons.",cr:"Photo source",view:"view photos",photos:"photos",foodH:"What to eat, and where",foodNote:"Tap a meal to see its menu and dish photos. Restaurants are suggestions; for 10 to 15 people, book a day ahead.",dish:"Dish",price:"About",showMenu:"See menu",dishes:"dishes",menuNote:"Menus are being updated per restaurant. Current photos show the dish, not this restaurant.",moveH:"Route map",mapLbl:"Map of stops",route:"Turn-by-turn route ↗",moveNote:"Tap a leg to see it on the map. Stops are at their real positions, joined by straight lines; tap the route button for turn-by-turn directions. Times are estimates by 29-seat coach.",prepH:"Before you go",wxH:"Weather in early July",wx:"Dry season: hot, sunny, little rain and calm sea. Great for swimming, but bring sunscreen, a hat and drink plenty of water.",packH:"Packing list",sosH:"Emergency numbers",leadNote:"Group leader and tour guide: to be added once confirmed.",src:"Itinerary references:",foot:"This page is for the whole family. Costs and booking codes live on the organiser's private page.",
+en:{navPlan:"Itinerary",navPlaces:"Places",navFood:"Dining",navHotel:"Accommodation",hotelH:"Accommodation",roomsH:"Room categories",hotelNote:"Hoi An: Legacy Hoi An Resort (planned). Da Nang not chosen yet. Room pictures are bed layouts.",amen:"Facilities",hroom:"Room categories at the resort",guests:"guests",roomSoon:"Bed layout of the room. Real room photos will be added later.",hotelTbd:"Hotel: being chosen",when:"Dates",area:"Area",inout:"Check-in / out",inoutV:"2 pm / 12 noon (usual)",map:"Open map",navMove:"Transport",navPrep:"Preparation",title:"Family trip to Da Nang & Hoi An",sub:"5 days, 4 nights after the wedding: 2 nights in Hoi An, 2 nights by the beach in Da Nang. Wednesday 7 to Sunday 11 July 2027, with Saturday night at the Dragon Bridge fire show.",sampleNote:"Dates, flight times and restaurants are tentative and will be updated once booked.",planH:"Detailed itinerary",placesH:"Where we're going",drawNote:"Tap a photo to open it, then swipe or use the arrows for more. Photos from Wikimedia Commons.",cr:"Photo source",view:"view photos",photos:"photos",foodH:"Dining by day",foodNote:"Tap a meal to see its menu and dish photos. Restaurants are suggestions; for 10 to 15 people, book a day ahead.",dish:"Dish",price:"About",showMenu:"See menu",dishes:"dishes",menuNote:"Menus are being updated per restaurant. Current photos show the dish, not this restaurant.",moveH:"Transport routes",mapLbl:"Map of stops",route:"Turn-by-turn route ↗",moveNote:"Tap a leg to see it on the map. Stops are at their real positions, joined by straight lines; tap the route button for turn-by-turn directions. Times are estimates by 29-seat coach.",prepH:"Trip preparation",wxH:"Weather outlook, early July",wx:"Dry season: hot, sunny, little rain and calm sea. Great for swimming, but bring sunscreen, a hat and drink plenty of water.",packH:"Packing checklist",sosH:"Emergency contacts",leadNote:"Group leader and tour guide: to be added once confirmed.",src:"Itinerary references:",foot:"This page is for the whole family. Costs and booking codes live on the organiser's private page.",
 days:"days",hours:"hours",mins:"min",gone:"Have a wonderful trip!",day:"Day",tips:"Notes for the day",min:"min",police:"Police",fire:"Fire",amb:"Ambulance",dn:"Da Nang",ha:"Hoi An",ct:"Can Tho",hcm:"Ho Chi Minh City",split:"2 groups"}};
 
 const D=[
