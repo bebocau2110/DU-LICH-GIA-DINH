@@ -36,8 +36,8 @@ nav.top a:hover{background:rgba(0,0,0,.08)}
 .count div{background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;text-align:center;min-width:76px}
 .count b{display:block;font-size:30px;line-height:1}
 .count span{font-size:13px}
-.route{display:flex;flex-wrap:nowrap;gap:clamp(3px,1vw,6px);align-items:center;margin-top:22px;font-weight:600;font-size:clamp(10px,2.65vw,15px);white-space:nowrap;overflow-x:auto;scrollbar-width:none}.route>span{flex:none}
-.route i{font-style:normal;background:rgba(255,255,255,.55);padding:5px clamp(5px,1.6vw,10px);border-radius:999px;flex:none}
+.hero .wrap>div:first-child{container-type:inline-size}.route{display:flex;flex-wrap:nowrap;gap:clamp(3px,1cqi,6px);align-items:center;margin-top:22px;font-weight:600;font-size:clamp(9px,2.85cqi,15px);white-space:nowrap;overflow-x:auto;scrollbar-width:none}.route>span{flex:none}
+.route i{font-style:normal;background:rgba(255,255,255,.55);padding:5px clamp(4px,1.6cqi,10px);border-radius:999px;flex:none}
 .hp{margin:0}.hp img{width:100%;height:auto;display:block;border-radius:18px;aspect-ratio:3/2;object-fit:cover}.hp{position:relative}.hp figcaption{position:absolute;right:10px;bottom:10px;font-size:11px;background:rgba(0,0,0,.45);color:#fff;padding:3px 8px;border-radius:999px}.hp a,.gal a{color:inherit}
 .note{font-size:13px;color:var(--mute);margin-top:10px}
 .hero .note{color:inherit;opacity:.8}
@@ -139,7 +139,7 @@ nav.top a:hover{background:rgba(0,0,0,.08)}
 .mvrow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:6px 16px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
 .bar{height:26px;border-radius:6px;background:var(--sea);color:var(--ink);font-size:13px;font-weight:700;display:flex;align-items:center;padding:0 8px;white-space:nowrap}
 .bar.fly{background:#f6dc8e}
-@media(max-width:600px){.mvrow{grid-template-columns:1fr}.daygrid,.hero .wrap{grid-template-columns:1fr}}
+@media(max-width:600px){.mvrow{grid-template-columns:1fr}.daygrid{grid-template-columns:1fr}}@media(max-width:1000px){.hero .wrap{grid-template-columns:1fr}.hp{max-width:640px}}
 .mapwrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start}
 #msvg{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
 .legs{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:520px;overflow:auto}
@@ -263,13 +263,15 @@ days:"days",hours:"hours",mins:"min",gone:"Have a wonderful trip!",day:"Day",tip
 const D=[
 {d:"2027-07-07",c:"ha",t:{vi:"Bay ra, Ngũ Hành Sơn, tối xem Ký ức Hội An",en:"Fly in, Marble Mountains, Hội An Memories show"},
 it:[
-["06:00","fly",{vi:"Tập trung tại sân bay Cần Thơ",en:"Meet at Can Tho airport"},{vi:"Có mặt trước giờ bay 2 tiếng để làm thủ tục cho cả đoàn.",en:"Arrive 2 hours early to check in the whole group."}],
+["06:00","fly",{vi:"Tập trung tại sân bay Cần Thơ",en:"Meet at Can Tho airport"},{vi:"Có mặt trước giờ bay 2 tiếng để làm thủ tục cho cả đoàn. Ai đói có thể ăn nhẹ hoặc uống sữa ở sân bay, bữa sáng chính ăn ở Đà Nẵng.",en:"Arrive 2 hours early to check in the whole group. Grab a light snack if hungry; proper breakfast is in Da Nang."}],
 ["08:00","fly",{vi:"Bay Cần Thơ → Đà Nẵng (dự kiến Vietnam Airlines 8:00)",en:"Flight Can Tho → Da Nang (planned Vietnam Airlines 8:00)"},{vi:"Bay thẳng khoảng 1 giờ 30 phút. Giờ bay tháng 7/2027 chưa công bố.",en:"Direct, about 1 h 30 min. July 2027 times not yet published."},{vi:"Hạ cánh khoảng 9:30",en:"Land around 9:30"}],
-["09:45","move",{vi:"Xe đón ở sân bay, đi Ngũ Hành Sơn",en:"Coach from the airport to the Marble Mountains"},{vi:"Hành lý để trên xe.",en:"Luggage stays on the coach."},{vi:"Sân bay → Ngũ Hành Sơn ~20 phút",en:"Airport → Marble Mountains ~20 min"}],
-["10:15","see",{vi:"Núi Thủy Sơn, động Huyền Không",en:"Thủy Sơn peak and Huyền Không cave"},{vi:"Có thang máy cho người lớn tuổi.",en:"There is a lift for older relatives."}],
-["11:30","move",{vi:"Xe vào Hội An",en:"Coach to Hoi An"},null,{vi:"Ngũ Hành Sơn → Hội An ~25 phút",en:"Marble Mountains → Hoi An ~25 min"}],
-["12:00","food",{vi:"Ăn trưa: cơm gà Hội An",en:"Lunch: Hội An chicken rice"}],
-["13:30","rest",{vi:"Về Legacy Hội An Resort, nghỉ, tắm hồ bơi",en:"To Legacy Hoi An Resort, rest, pool time"},{vi:"Nhận phòng chính thức từ 15:00, đoàn đông nên báo trước để nhận sớm.",en:"Official check-in from 3 pm; ask ahead for early check-in."},{vi:"Phố cổ → resort ~10 phút",en:"Old town → resort ~10 min"}],
+["09:45","move",{vi:"Xe đón ở sân bay, đi ăn sáng",en:"Coach from the airport to breakfast"},{vi:"Hành lý để trên xe.",en:"Luggage stays on the coach."},{vi:"Sân bay → quán ~15 phút",en:"Airport → restaurant ~15 min"}],
+["10:00","food",{vi:"Ăn sáng: bún chả cá Đà Nẵng",en:"Breakfast: Da Nang fish-cake noodle soup"},{vi:"Ăn no vì bữa trưa lùi sang khoảng 12:45.",en:"Eat well, lunch is around 12:45."}],
+["10:45","move",{vi:"Xe đi Ngũ Hành Sơn",en:"Coach to the Marble Mountains"},null,{vi:"Trung tâm Đà Nẵng → Ngũ Hành Sơn ~15 phút",en:"Da Nang centre → Marble Mountains ~15 min"}],
+["11:00","see",{vi:"Núi Thủy Sơn, động Huyền Không",en:"Thủy Sơn peak and Huyền Không cave"},{vi:"Có thang máy cho người lớn tuổi.",en:"There is a lift for older relatives."}],
+["12:15","move",{vi:"Xe vào Hội An",en:"Coach to Hoi An"},null,{vi:"Ngũ Hành Sơn → Hội An ~25 phút",en:"Marble Mountains → Hoi An ~25 min"}],
+["12:45","food",{vi:"Ăn trưa: cơm gà Hội An",en:"Lunch: Hội An chicken rice"}],
+["14:00","rest",{vi:"Về Legacy Hội An Resort, nghỉ, tắm hồ bơi",en:"To Legacy Hoi An Resort, rest, pool time"},{vi:"Nhận phòng chính thức từ 15:00, đoàn đông nên báo trước để nhận sớm.",en:"Official check-in from 3 pm; ask ahead for early check-in."},{vi:"Phố cổ → resort ~10 phút",en:"Old town → resort ~10 min"}],
 ["16:30","see",{vi:"Xe trung chuyển của resort ra phố cổ: chùa Cầu, nhà cổ Tấn Ký",en:"Old town walk: Japanese Bridge, Tấn Ký house"},{vi:"Mua vé tham quan phố cổ tại quầy.",en:"Buy the old town ticket at a booth."}],
 ["18:00","food",{vi:"Ăn tối sớm: cao lầu, hoành thánh chiên",en:"Early dinner: cao lầu noodles, fried wontons"}],
 ["19:15","move",{vi:"Đi bộ hoặc xe sang Công viên Ấn tượng Hội An",en:"Walk or ride to Hội An Memories Land"},null,{vi:"Phố cổ → nơi diễn ~10 phút",en:"Old town → show venue ~10 min"}],
@@ -334,8 +336,8 @@ const P=[
 const MB={vi:{b:"Sáng",l:"Trưa",d:"Tối"},en:{b:"Breakfast",l:"Lunch",d:"Dinner"}};
 const v=(a,b)=>({vi:a,en:b});
 const F=[
-[ ["b","06:30",v("Ăn nhẹ ở sân bay Cần Thơ","Snack at Can Tho airport"),v("Quầy ăn trong nhà ga, ăn trước khi lên máy bay.","Food counters in the terminal, before boarding."),"f_banhmi",[[v("Phở bò","Beef phở"),"~80k"],[v("Bánh mì","Bánh mì"),"~50k"],[v("Cà phê sữa đá","Iced milk coffee"),"~45k"]],"Can Tho International Airport"],
-  ["l","12:00",v("Cơm gà Bà Buội, Hội An","Bà Buội chicken rice, Hoi An"),v("Quán lâu đời trong phố cổ, món đặc sản Hội An.","Long-running old town shop, a Hội An classic."),"f_comga",[[v("Cơm gà xé","Shredded chicken rice"),"~50k"],[v("Cơm gà đùi","Chicken leg rice"),"~70k"],[v("Súp gà, đu đủ bóp","Chicken soup, papaya salad"),"kèm"]],"Com ga Ba Buoi Hoi An"],
+[ ["b","10:00",v("Bún chả cá Đà Nẵng","Da Nang fish-cake noodle soup"),v("Ăn ngay sau khi hạ cánh, trên đường từ sân bay đi Ngũ Hành Sơn. Món sáng đặc trưng của Đà Nẵng.","Right after landing, on the way to the Marble Mountains. Da Nang's signature breakfast."),"",[[v("Bún chả cá","Fish-cake noodle soup"),"~40k"],[v("Bún cá sứa","Fish and jellyfish noodles"),"~45k"],[v("Nước mía, trà đá","Sugarcane juice, iced tea"),"~15k"]],"Bun cha ca Da Nang"],
+  ["l","12:45",v("Cơm gà Bà Buội, Hội An","Bà Buội chicken rice, Hoi An"),v("Quán lâu đời trong phố cổ, món đặc sản Hội An.","Long-running old town shop, a Hội An classic."),"f_comga",[[v("Cơm gà xé","Shredded chicken rice"),"~50k"],[v("Cơm gà đùi","Chicken leg rice"),"~70k"],[v("Súp gà, đu đủ bóp","Chicken soup, papaya salad"),"kèm"]],"Com ga Ba Buoi Hoi An"],
   ["d","18:00",v("Cao lầu và bánh bao bánh vạc","Cao lầu and white rose dumplings"),v("Ăn sớm trong phố cổ để kịp show Ký ức Hội An lúc 20:00.","Early dinner in the old town to make the 8 pm show."),"f_caolau",[[v("Cao lầu","Cao lầu noodles"),"~40k"],[v("Hoành thánh chiên","Fried wontons"),"~60k"],[v("Bánh bao bánh vạc (hoa hồng trắng)","White rose dumplings"),"~50k"]],"Cao lau Hoi An"] ],
 [ ["b","07:00",v("Bánh mì Phượng","Bánh mì Phượng"),v("Tiệm bánh mì nổi tiếng nhất Hội An. Nên đặt trước cho cả đoàn.","Hội An's most famous bánh mì. Pre-order for the group."),"f_banhmi",[[v("Bánh mì thập cẩm","Mixed bánh mì"),"~35k"],[v("Bánh mì gà","Chicken bánh mì"),"~35k"],[v("Sinh tố","Fruit smoothie"),"~30k"]],"Banh mi Phuong Hoi An"],
   ["l","11:30",v("Quán quê ở Cẩm Thanh","Countryside eatery, Cẩm Thanh"),v("Ăn ngay sau khi đi thuyền thúng ở rừng dừa.","Right after the basket-boat ride."),"f_banhxeo",[[v("Bánh xèo","Bánh xèo pancakes"),"~60k/đĩa"],[v("Cá kho tộ","Clay-pot fish"),"~120k"],[v("Canh chua, rau muống xào","Sour soup, stir-fried greens"),"~80k"]],"Cam Thanh Hoi An restaurant"],
@@ -386,7 +388,7 @@ function tabs(){
   $("tabs").innerHTML=D.map((d,i)=>`<button role="tab" id="tab${i}" aria-selected="${i===sel}"><b>${T[L].day} ${i+1}</b><span>${fd(d.d)} · ${T[L][d.c]}</span></button>`).join("");
   D.forEach((d,i)=>$("tab"+i).onclick=()=>{sel=i;tabs();day()});
 }
-const PK={"0|10:15":"marble","0|16:30":"hoian","1|09:00":"basket","1|19:30":"hoian","2|09:30":"linhung","2|16:30":"beach","2|20:30":"dragon","3|08:30":"golden","3|21:00":"dragon"};
+const PK={"0|11:00":"marble","0|16:30":"hoian","1|09:00":"basket","1|19:30":"hoian","2|09:30":"linhung","2|16:30":"beach","2|20:30":"dragon","3|08:30":"golden","3|21:00":"dragon"};
 function day(){
   const d=D[sel];
   $("day").innerHTML=`<div class="dayhead"><h3>${tx(d.t)}</h3><span class="pill ${d.c==="ha"?"ha":""}">${T[L][d.c]} · ${fd(d.d)}</span></div>
