@@ -30,7 +30,7 @@ nav.top a:hover{background:rgba(0,0,0,.08)}
 .lang button{border:0;background:transparent;color:inherit;padding:8px 14px;min-height:40px;font-weight:700}
 .lang button[aria-pressed=true]{background:var(--ochreInk);color:var(--ochre)}
 .hero{background:var(--ochre);color:var(--ochreInk);padding-top:20px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:start}
 .hero .sub{font-size:18px;margin-top:12px;max-width:34em}
 .count{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
 .count div{background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;text-align:center;min-width:76px}
@@ -38,7 +38,7 @@ nav.top a:hover{background:rgba(0,0,0,.08)}
 .count span{font-size:13px}
 .route{display:flex;flex-wrap:nowrap;gap:clamp(3px,1vw,6px);align-items:center;margin-top:22px;font-weight:600;font-size:clamp(10px,2.65vw,15px);white-space:nowrap;overflow-x:auto;scrollbar-width:none}.route>span{flex:none}
 .route i{font-style:normal;background:rgba(255,255,255,.55);padding:5px clamp(5px,1.6vw,10px);border-radius:999px;flex:none}
-.hp{margin:0}.hp img{width:100%;height:auto;display:block;border-radius:18px;aspect-ratio:3/2;object-fit:cover}.hp figcaption{font-size:13px;margin-top:6px;opacity:.8}.hp a,.gal a{color:inherit}
+.hp{margin:0}.hp img{width:100%;height:auto;display:block;border-radius:18px;aspect-ratio:3/2;object-fit:cover}.hp{position:relative}.hp figcaption{position:absolute;right:10px;bottom:10px;font-size:11px;background:rgba(0,0,0,.45);color:#fff;padding:3px 8px;border-radius:999px}.hp a,.gal a{color:inherit}
 .note{font-size:13px;color:var(--mute);margin-top:10px}
 .hero .note{color:inherit;opacity:.8}
 /* days */
@@ -193,7 +193,6 @@ details{margin-top:8px}
       <p class="sub" data-t="sub">5 ngày 4 đêm sau đám cưới: 2 đêm phố cổ Hội An, 2 đêm biển Đà Nẵng. Thứ Tư 7/7 đến Chủ Nhật 11/7/2027. Hội An trước để xem Ký ức Hội An, rồi ra Đà Nẵng kịp tối thứ Bảy xem Cầu Rồng phun lửa.</p>
       <div class="count" id="count"></div>
       <div class="route" id="route"></div>
-      <p class="note" data-t="sampleNote">Ngày, giờ bay và quán ăn đang là dự kiến, sẽ cập nhật khi chốt.</p>
     </div>
     <figure class="hp"><img src="img/hoian1.jpg" alt="Đèn lồng phố cổ Hội An" width="960" height="640"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Hoi_An_lantern_lights_(39513532072).jpg">Ảnh: Wikimedia Commons</a></figcaption></figure>
   </div>
