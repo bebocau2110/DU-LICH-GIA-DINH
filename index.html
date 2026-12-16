@@ -36,8 +36,8 @@ nav.top a:hover{background:rgba(0,0,0,.08)}
 .count div{background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;text-align:center;min-width:76px}
 .count b{display:block;font-size:30px;line-height:1}
 .count span{font-size:13px}
-.route{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:22px;font-weight:600;font-size:15px}
-.route i{font-style:normal;background:rgba(255,255,255,.55);padding:5px 10px;border-radius:999px}
+.route{display:flex;flex-wrap:nowrap;gap:clamp(3px,1vw,6px);align-items:center;margin-top:22px;font-weight:600;font-size:clamp(10px,2.65vw,15px);white-space:nowrap;overflow-x:auto;scrollbar-width:none}.route>span{flex:none}
+.route i{font-style:normal;background:rgba(255,255,255,.55);padding:5px clamp(5px,1.6vw,10px);border-radius:999px;flex:none}
 .hp{margin:0}.hp img{width:100%;height:auto;display:block;border-radius:18px;aspect-ratio:3/2;object-fit:cover}.hp figcaption{font-size:13px;margin-top:6px;opacity:.8}.hp a,.gal a{color:inherit}
 .note{font-size:13px;color:var(--mute);margin-top:10px}
 .hero .note{color:inherit;opacity:.8}
