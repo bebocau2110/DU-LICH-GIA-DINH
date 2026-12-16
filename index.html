@@ -61,7 +61,7 @@ nav.top a:hover{background:rgba(0,0,0,.08)}
 .dot.food{background:var(--red);box-shadow:0 0 0 2px #e48888}
 .dot.fly{background:#fbe9b0;box-shadow:0 0 0 2px #e0c46c}
 .dot.rest{background:var(--bg)}
-.tl .what{font-weight:700;font-size:17px}
+.tl .what{font-weight:700;font-size:17px}.wph{all:unset;cursor:pointer;font-weight:700;font-size:17px;color:var(--seaDeep);text-decoration:underline;text-underline-offset:3px}.wph:focus-visible,.tth:focus-visible{outline:2px solid var(--seaDeep);outline-offset:2px;border-radius:6px}.cam{text-decoration:none;display:inline-block;font-size:14px}.tth{all:unset;cursor:pointer;display:flex;gap:6px;margin-top:8px;align-items:center}.tth img{width:96px;height:64px;object-fit:cover;border-radius:8px;display:block}.tth span{font-weight:700;color:var(--seaDeep);font-size:14px}
 .tl .det{color:var(--mute);font-size:15px}
 .tl .mv{display:inline-block;margin-top:4px;font-size:13px;font-weight:600;color:var(--seaDeep);border:1px dashed var(--seaDeep);border-radius:8px;padding:2px 8px}
 .daygrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
@@ -181,7 +181,7 @@ details{margin-top:8px}
 <body>
 <nav class="top">
   <div class="scroll">
-    <a href="#lich" data-t="navPlan">Lịch trình</a><a href="#diem" data-t="navPlaces">Điểm đến</a><a href="#ks" data-t="navHotel">Khách sạn</a><a href="#an" data-t="navFood">Ăn uống</a><a href="#dichuyen" data-t="navMove">Di chuyển</a><a href="#chuanbi" data-t="navPrep">Chuẩn bị</a>
+    <a href="#lich" data-t="navPlan">Lịch trình</a><a href="#ks" data-t="navHotel">Khách sạn</a><a href="#an" data-t="navFood">Ăn uống</a><a href="#dichuyen" data-t="navMove">Di chuyển</a><a href="#chuanbi" data-t="navPrep">Chuẩn bị</a>
   </div>
   <div class="lang" role="group" aria-label="Ngôn ngữ / Language"><button id="lvi" aria-pressed="true">VI</button><button id="len" aria-pressed="false">EN</button></div>
 </nav>
@@ -203,12 +203,6 @@ details{margin-top:8px}
   <h2 data-t="planH">Lịch trình từng ngày</h2>
   <div class="tabs" role="tablist" id="tabs"></div>
   <div id="day"></div>
-</div></section>
-
-<section id="diem" class="band places"><div class="wrap">
-  <h2 data-t="placesH">Những nơi cả nhà sẽ ghé</h2>
-  <div class="gal" id="gal"></div>
-  <p class="note" data-t="drawNote">Bấm vào ảnh để xem phóng to, vuốt hoặc bấm mũi tên để xem các ảnh khác. Ảnh từ Wikimedia Commons.</p>
 </div></section>
 
 <section id="ks" class="band" style="background:var(--seaSoft)"><div class="wrap">
@@ -393,13 +387,14 @@ function tabs(){
   $("tabs").innerHTML=D.map((d,i)=>`<button role="tab" id="tab${i}" aria-selected="${i===sel}"><b>${T[L].day} ${i+1}</b><span>${fd(d.d)} · ${T[L][d.c]}</span></button>`).join("");
   D.forEach((d,i)=>$("tab"+i).onclick=()=>{sel=i;tabs();day()});
 }
+const PK={"0|10:15":"marble","0|16:30":"hoian","1|09:00":"basket","1|19:30":"hoian","2|09:30":"linhung","2|16:30":"beach","2|20:30":"dragon","3|08:30":"golden","3|21:00":"dragon"};
 function day(){
   const d=D[sel];
   $("day").innerHTML=`<div class="dayhead"><h3>${tx(d.t)}</h3><span class="pill ${d.c==="ha"?"ha":""}">${T[L][d.c]} · ${fd(d.d)}</span></div>
-  <div class="daygrid"><ol class="tl">${d.it.map(([tm,k,w,det,mv])=>`<li><time>${tm}</time><span class="dot ${k}"></span><div><div class="what">${tx(w)}</div>${det?`<div class="det">${tx(det)}</div>`:""}${mv?`<span class="mv">${tx(mv)}</span>`:""}</div></li>`).join("")}</ol>
+  <div class="daygrid"><ol class="tl">${d.it.map(([tm,k,w,det,mv])=>`<li><time>${tm}</time><span class="dot ${k}"></span><div>${(()=>{const pk=PK[sel+"|"+tm],ph=pk&&G[pk]&&G[pk].length?G[pk]:null;return ph?`<button class="what wph" onclick="openLb('${pk}',0)">${tx(w)} <span class="cam" aria-hidden="true">📷</span></button>${det?`<div class="det">${tx(det)}</div>`:""}<button class="tth" onclick="openLb('${pk}',0)" aria-label="${tx(w)}: ${T[L].view}">${ph.slice(0,3).map(([src])=>`<img src="${src}" alt="" loading="lazy">`).join("")}${ph.length>3?`<span>+${ph.length-3}</span>`:""}</button>`:`<div class="what">${tx(w)}</div>${det?`<div class="det">${tx(det)}</div>`:""}`})()}${mv?`<span class="mv">${tx(mv)}</span>`:""}</div></li>`).join("")}</ol>
   <aside class="tip"><h3>${T[L].tips}</h3><ul>${d.tips[L].map(x=>`<li>${x}</li>`).join("")}</ul></aside></div>`;
 }
-function gal(){$("gal").innerHTML=P.filter(([k])=>G[k]&&G[k].length).map(([k,n,c])=>`<figure><button class="ph" id="ph_${k}" aria-label="${tx(n)}: ${T[L].view}"><img src="${G[k][0][0]}" alt="${tx(n)}" loading="lazy" width="960" height="640"><span class="cnt">${G[k].length} ${T[L].photos}</span></button><figcaption><b>${tx(n)}</b><span>${tx(c)}</span></figcaption></figure>`).join("");
+function gal(){if(!$("gal"))return;$("gal").innerHTML=P.filter(([k])=>G[k]&&G[k].length).map(([k,n,c])=>`<figure><button class="ph" id="ph_${k}" aria-label="${tx(n)}: ${T[L].view}"><img src="${G[k][0][0]}" alt="${tx(n)}" loading="lazy" width="960" height="640"><span class="cnt">${G[k].length} ${T[L].photos}</span></button><figcaption><b>${tx(n)}</b><span>${tx(c)}</span></figcaption></figure>`).join("");
   P.forEach(([k])=>{const b=$("ph_"+k);if(b)b.onclick=()=>openLb(k,0)})}
 let lbK=null,lbI=0,lbBack=null;
 function openLb(k,i){lbK=k;lbBack=document.activeElement;const pl=P.find(x=>x[0]===k);$("lbT").textContent=tx(pl[1]);
