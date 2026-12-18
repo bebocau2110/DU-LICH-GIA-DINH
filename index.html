@@ -442,6 +442,7 @@ function tabs(){
   D.forEach((d,i)=>$("tab"+i).onclick=()=>{sel=i;tabs();day()});
 }
 const PK={"2|08:45":"hoian","0|11:00":"marble","0|14:00":"legacy_all","0|16:30":"hoian","1|08:00":"basket","1|09:45":"duck","1|19:30":"hoian","4|07:45":"linhung","2|16:30":"beach","2|20:30":"dragon","3|08:30":"golden","3|21:00":"dragon"};
+const PV={"0|14:00":"img/g/legacy-video.mp4"};
 const KEEPM={"2|11:45":1,"4|11:15":1};
 function day(){
   const d=D[sel];
@@ -479,7 +480,7 @@ function openRoom(hi,ri){const h=H[hi],[n,b,c,k,ph]=h.rooms[ri],t=T[L];lbBack=do
   $("md").hidden=false;document.body.style.overflow="hidden";$("mdX").focus()}
 function openIt(di,tm){const it=D[di].it.find(x=>x[0]===tm),t=T[L],pk=PK[di+"|"+tm],ph=pk&&G[pk]?G[pk]:[];lbBack=document.activeElement;
   $("mdT").textContent=tx(it[2]);
-  $("mdB").innerHTML=`<p>${tm} · ${t.day} ${di+1}</p><p>${tx(it[3])}</p>${ph.length?`<div class="mph">${ph.map(([src],j)=>`<figure><button class="zb" onclick="openLb('${pk}',${j})" aria-label="${t.zoom}"><img src="${src}" alt=""></button></figure>`).join("")}</div>`:""}`;
+  $("mdB").innerHTML=`<p>${tm} · ${t.day} ${di+1}</p><p>${tx(it[3])}</p>${PV[di+"|"+tm]?`<video class="hvid" src="${PV[di+"|"+tm]}" poster="${PV[di+"|"+tm].replace(".mp4",".jpg")}" controls playsinline preload="none"></video>`:""}${ph.length?`<div class="mph">${ph.map(([src],j)=>`<figure><button class="zb" onclick="openLb('${pk}',${j})" aria-label="${t.zoom}"><img src="${src}" alt=""></button></figure>`).join("")}</div>`:""}`;
   $("md").hidden=false;document.body.style.overflow="hidden";$("mdX").focus()}
 function closeMd(){$("md").hidden=true;document.body.style.overflow="";lbBack&&lbBack.focus()}
 let leg=0;
