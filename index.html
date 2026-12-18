@@ -108,7 +108,7 @@ nav.top a:hover{background:rgba(0,0,0,.08)}
 @media print{@page{size:A4;margin:12mm}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 /* hotels */
 .hgrid{display:grid;grid-template-columns:1fr;gap:16px}
-.hcl,.hcr{display:grid;gap:8px;align-content:start}@media(min-width:800px){.hgrid .hc{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px}}
+.hcl,.hcr{display:grid;gap:8px;align-content:start}.hgrid .hc dl{grid-template-columns:1fr;gap:0}.hgrid .hc dd{margin-bottom:8px}@media(min-width:700px){.hgrid .hc .hgal{grid-template-columns:repeat(4,1fr)}}
 .hc{background:var(--card);border-radius:16px;padding:18px;display:grid;gap:8px;border:1px solid var(--line)}
 .hc h3{font-size:20px}.hc dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:17px}.hc dt{color:var(--mute)}.hc dd{margin:0;font-weight:600}
 .hc a.map{justify-self:start;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--sea);color:var(--ink);font-weight:700;text-decoration:none}
